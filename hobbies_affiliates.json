@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "hiking",
+    "title": "Hiking",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Lightweight-Hydration-Backpack-Running-Bladder/dp/B09TR9LPKN?crid=12VKSJ6IYCHUG&dib=eyJ2IjoiMSJ9.8-p8Tz5nF_FS8y5lJ62AJVGmzeEMHjbY_A3HNnwzcJ38O1Z384hhfH7hNuRp7faHoABaBbenP-N8bgZLJjwAv4r79MtUg8-hNwTHx-s9j2NjXHvgGfCjPpaoHtitcX3bVbToXpQM53KfxgbNTBH7g1Fm28-ddKSADefEv1ELQ0oottuXBYm33DA4w7ujmqdXsf1EU4wPaF2SklkPjyT8zeoETMx0XtqVAOQbLMRMK7U4NO0LCKIKJLFm-J9xFZpcB8n8IvOwgNRy3CS6aXSmX7ApSVJSYzpE93a4Hxib3O4.ZwS1KNul93rgPzhfBCC43TfWaqc6pSkqpLkHG77Pt0A&dib_tag=se&keywords=Hiking&qid=1761792034&s=sporting-goods&sprefix=hiking%2Csporting%2C298&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=4e8539abd22b0cc2c756390c6afc902f&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/TrailBuddy-Walking-Poles-Collapsible-Lightweight/dp/B01MRQCENJ?crid=G8AT72OS6W8T&dib=eyJ2IjoiMSJ9.fEkAVr7IrqI5PTj60JrV1Yoh_Er-Vi1p4uk6GZM-qGIllXmQxhd3qcbkmBXDytUnHARGSOrRw1CLrAeuyEFkLcdc-w0i7Xn_t80pr6pP1Wk_8CmduKvwLbaHHGnoEzH9iNeLKrJJ28CVmqHmOc5LamcaBzotG7uhtpaga-MwdMGpXCThsZVw_hTVZ1WaRZwV6nGS1JE12V8ObkScdmOy8pgItrgirZW8D0ebl2M-uBrLlpFvXixOK4V-CEl_RTaGvi87CMjLV_xyZYwGxSEgCnuzu5YhCv6vRyvATUldfDo.Pqh10yQYTAYo47sx2zoh3-pLLPnVmow6aH0HmWaFGqc&dib_tag=se&keywords=Hiking%2Bpoles&qid=1761792213&s=sporting-goods&sprefix=hiking%2Bpoles%2Csporting%2C135&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=1230fdf5efefece570d086b35d874fcf&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Flashlight-LHKNL-Ultra-Light-Rechargeable-Waterproof/dp/B08D66HCXW?crid=17A1B976QGOR0&dib=eyJ2IjoiMSJ9.MLYixFC7y7SYjTpltGXAsoB5H711-IqfzMoH3sMOGup8qCboFAqpzkx1lqZ8A1bSVNuzn7JqvM1Nm6ALOgH5dmYZiRpn5PCqYGLOYtp7qk1BDKqheuAEStt16zpv1jV8BMHj7gliUH9RLGbdP_w8bDN6XkJhgjqbaYLktS9wd70QW9trpU4KLujSJlJiOWHzM3RsARL4YhKiPf5z-e1JksIIZVe96RxoOseqT3VHJF1zKTA5XF8oIN8CWQ-zG4udJuLq-P1L5NE9OuNc5NSNwl7jOXr5cwLxHLAK8kJbqAo.lSFzSgOVsCGeq9UPoz3T6U60lVfGQS3Xs46N7EE8Z6k&dib_tag=se&keywords=headlamp%2Bhiking&qid=1761792494&s=sporting-goods&sprefix=headlamp%2Bhikin%2Csporting%2C123&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=538e6ca5bc1eef0149e1fa0bb1dad4fc&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Garmin-Instinct-Charging-Capabilities-Multi-GNSS/dp/B09NMKGRMZ?crid=21UYO8BVNVMIU&dib=eyJ2IjoiMSJ9.B8pU4q9TAphcyhiWOVe7lCLRoZmOqV23YnujVWyM_B9kdTvDgV-nl4cxUn9c3TYhv7szQsocgxfhFPDljjs467f_jZURnlH_ZoyBkbOK3iXPB0lfEpdwSAdgZqefYKijGV6JAkkK-D6y9tNpew6g_1-qyA3S9Ha_ph99tiJnr_c1Cm-9R-03QQcHD_jo6tX3aV_ZjtCnw1YI39lA9ERKyFgX89dQv-ovqY4E0Qn9lT8y03Vu56vilQjW3xyVDTX41UmcBFO_3LESpJs7HQeqGPiKphCd6os9MpBZa9O5H0I._g4UuWN1qCRB9DNQDMnLrKmRdrZz1Zgv9Od95s-OYWU&dib_tag=se&keywords=Hiking%2Bgps&qid=1761792283&s=sporting-goods&sprefix=hiking%2Bgp%2Csporting%2C126&sr=1-11&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8e6ef19cbd97cd3d30f008209bce7d87&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "backpacking",
+    "title": "Backpacking",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/TETON-Sports-Internal-Frame-Pacific/dp/B09DRD38DY?crid=OLXUNRG41L0Y&dib=eyJ2IjoiMSJ9.fzoEGPHFd_CDVmjuBg2DxXmYibATXlHAzM2BRIPrTy6qrgJH3K260Pt-K79nahGjY7PID50zcnbBuDHcSAEHWwY10RV9kSanME6TohxAv1kvRO_EPzejpJmlLfEPqsHABc-_haEi_1sMHErOzNm5tawWwgeV0XUM_wWtZCRbPmQF2rPV4wfrS1yNg0IYNsvfLWN1iXLnOX3niYpu5W4w5DxvqbpZfq2XVXW0LDDvFt53rm00N7mZaGi7jMg5qXfKcaWWbp8lBKB3oCxkajoZGbYhycJ6d3mPHRK-wGlIK9g.74c1ku1xp4XFk8htDSeVPzwbpnE-G5aVPs6mEJMXOSw&dib_tag=se&keywords=Backpacking%2Bbackpack&qid=1761792305&s=sporting-goods&sprefix=backpacking%2Bbackpac%2Csporting%2C126&sr=1-1-spons&ufe=app_do%3Aamzn1.fos.9fe8cbfa-bf43-43d1-a707-3f4e65a4b666&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=2036c13c7c3874105196d400ea814f66&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/ZOOOBELIVES-Degree-Hydrophobic-Sleeping-Adults/dp/B085J2M1VT?crid=E71QFDNN8WKC&dib=eyJ2IjoiMSJ9.d5SDbvgcOU-YIOUGuCnlwQ0jA6RvuWKkk_7XlPNcFfnPud_MFGGpqvoNtFY28_yOd98ms2UN84i8gWEgqgpmMHQZqq1OBUM5K-0hbZfQdfBa4slWQwbZNu3cQAaP0dn7bbshRFJTG8r0aTB3ajCUcFAqA28jc95fIfDVTIVwLB7QiT57hZCtO5BLR9LxuTKRSDhYcZRRQl3OT5L4p5GjVmcx_7lL6B8pey4rfQE_Bm72WVk3bAYQEUHVVaVC8FORtjffoL9wuqpoGNZpfFISzx8xMdj3OW02D8Oal8xo-qw.A2MMz-nnNEmEZFTiKknpiXRcmaADT5LVBmerh5k6RtE&dib_tag=se&keywords=Backpacking%2Bsleeping%2Bbag&qid=1761792323&s=sporting-goods&sprefix=backpacking%2Bsleeping%2Bbag%2Csporting%2C132&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a39b68e680748825639e2441315de7e3&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Ultralight-Sleeping-Gear-Doctors-ApolloAir/dp/B08D8VZPDL?crid=1CU7U0NMPSSLG&dib=eyJ2IjoiMSJ9.b23FPq356evHEzS1E6h9jl1a5H5-t1-T1vNQmExdOINDlsrL86xkcrRxQ1F9s2_Qh0a6YxdTdVOsAcBwDAAv66Sk8SND_KqQC4jhpp987EMMJMs9c7NH7yoLu3_lUwPqwlya6kIEs9reNiA24sfrvcTLQPTD2fkk6XuVuPo3XZcXuyUGMsnXUbk41uGhr6WJDbZMYGTaIVUjbTEt0AEVVVktCnUfNMt1tpFuyA6OSFnfSXP_akUDspXE0O2iP-U5OJHsQXH1XlviHPvGlVwcrT9IqeHLxueMzaUCueQjfuQ._o_tDKPZdEI9kTY1obft0LMrbjhG3_eoyiJSUC8Hd8w&dib_tag=se&keywords=Backpacking%2Bpad&qid=1761792335&s=sporting-goods&sprefix=backpacking%2Bpa%2Csporting%2C112&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=d8a977afe65c4e30139491070312b61e&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Fire-Maple-Personal-Equipment-Portable-Ultralight/dp/B07F2VP353?crid=1CAR4660UTGDB&dib=eyJ2IjoiMSJ9.hGyvKdzomNv0EwL-LJS6iJqHaGaBM7t4h7IvzDDNU5s5QUbJPnk5QM2XA29VXbWfhNOUkyGcL9Q5gytPQJI9p1GupK-hjeNbaCXZxy7Sb22tDtqyQAdftjQSCDie4D1mfH_taUDtNIqSEtJAZgODDWBLRxzTGlrbqualtnVbIr96BlJoJyvcXTO8tXR5tUQ3AtnqA6NOUS1Z_9fC0kPRCY2xP1KYs7GTrQy_GhgbVqL8T3RjaiEDIaA-C5BSL9cWBZPelI0G9RjqboOW_otvdSyESv0CjT0HB5TRWJD3AMw.qbtK6oiJ6x-lk6GzegHg1cBmntJBZgnl0TPIu7v67Jk&dib_tag=se&keywords=Backpacking%2Bstove&qid=1761792348&s=sporting-goods&sprefix=backpacking%2Bstov%2Csporting%2C115&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9e7360401401770fba0b983d9c197746&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Night-Cat-Backpacking-Lightweight-Mountaineering/dp/B094FZMYGF?crid=2JLS35N5UEXMM&dib=eyJ2IjoiMSJ9.fSBbhN6-22Z7D37U7cQYjNtZN39S7AZdbNKD6Dk2LpcLH1vmkYPDaQVntVHJDEelUbLDw0xutyPW49g_l--xNR83K-cAIbU0DpDjUCZfaII4Soidj_GPzzLk_sZemptd9E1U942v93gPzw_3ZwrsRhaU0rC3TuxEMdIjvtgSn64q3PJgHCk4JNArZiAjTPIOTnG7t2zbu0_DndiQ-1jiNmYwSTEb6uV99g1ncQEI_A2TANovzJhFMw7breUMaBZhvD1ThXbDFnVqY_Pe_RCjQc4AZaD3lKKmoFg9M-Q5ZlA.N4dex7y61teEy1UOkqVNpWL4inrL0IJPM4r6wfMMPTQ&dib_tag=se&keywords=backpacking%2Btent&qid=1761792390&s=sporting-goods&sprefix=backpacking%2Btent%2Csporting%2C116&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=94bb96e0d59bdc829732d1ebeecf6d74&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/TiTo-Titanium-Ultralight-Portabale-Backpacking/dp/B07NR2Y6FY?crid=2IY25STPCCADK&dib=eyJ2IjoiMSJ9.XNazhSwkLuzDazBqSX9TqVYKTvNXLR0StJZ9Q_mQU5NWrAhgHHiWQ5w8mXaRwYlRBijLjoi-42OP6nT2Zdh3gJCMIHlgrT8LYzx0pXFdsUoFB0gHAb7iXSgsmsDG6UArVsp_vfryj8HTJOAxOC8VM_ZtU6WLML1s39NTG2DWHCwFWExVfGgmtei_Mm9GClhi76PGR2v-9hvQni7GVGeriyKtQb1JlNRLdAGNjoCBNSroxgLaMcPcGgmmHbIvTWSs8yhM4FmQKa6wLicYYyqlkL8h4WqlBoVevk4TFdayKcg.q1f_d81Bbh-40fxQTpLQaaggDhPImgsJvP7kpc2drcU&dib_tag=se&keywords=backpacking&qid=1761792435&s=sporting-goods&sprefix=backpacking%2Csporting%2C149&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a68756b15811f1bd69e160da8667f309&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Mountain-House-Emergency-Survival-Servings/dp/B084GVLG9B?crid=3IE9UCJCDV4DW&dib=eyJ2IjoiMSJ9.ZJqOSxKCAoTcdTq-0XCOLHVFka44vdQ4CSXbpzn1pueRHQPCJ0Uz0pDA-wVeP5BTkOZ_2bw9uL0dDJcKgALlgZMZzEaFwPuq7umntBZiJmWvTs3ElC1bGM21JpBSkc1_XTei5W_HM_LY64cSbP18i9ovhZR4s3HzgzXm0izba4zQIPUgMNDoxH6Vk49bb3UXRufXublkm8z2VYeiioMeBtEoIbATCih-PHR9JQ6cqrnTErPXrd90d4Ydw9IZNCCdkGIXlCsDFUH_9FgUmrQvAc0dpoHzlPUoWLFKfSyYuJQ.yo1FwuE2paAEWPgoVDSoe2u3AZ80H6uAQd0BALI8Iz4&dib_tag=se&keywords=backpacking%2Bmeals&qid=1761792376&s=sporting-goods&sprefix=Backpacking%2Bmeals%2Csporting%2C122&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=17420fa6f88fd64cf36dc756bd8f1667&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Waterdrop-Portable-Filtration-Emergency-Backpacking/dp/B086QNLBB4?crid=2TR214WB6SI2X&dib=eyJ2IjoiMSJ9.6FzHRZ2S0XiXAbyFsuFmCG0Zh3PEuLB-cVB5C08J1nkLWQgA78Yyw806zwfp_z-dkm3JOMeUfWRHFll0rvxdLKy2aFj9NfZ82JdUNyoR4l0oqhumNYtIu-I-C5f9Px67SjBv7wdegD_kPG752XSBBD_regdoRu2A0f38h2iz9IFa32KbqylnxulFr5G6UVVbc4f3kBMEG8IhzbSBk63JcFORjrOmqZsTJyvWFb_9nU4y4K43ymVwMFgj3D2G4e7ziuAva-iwJQi7NVvM5Jls4Q23s1OpUj5RCTRNXdH0wgQ.FB1xq9d9hAQBWCA25fxDk9sUmC7vB108au4TTjCm9zM&dib_tag=se&keywords=backpacking+water+filter&qid=1761792462&s=sporting-goods&sprefix=backpacking+water+filte%2Csporting%2C118&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8903164c68ad0fc88e3c98172b9cc6ef&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trail-running",
+    "title": "Trail running",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/ALTRA-Mens-Lone-Trail-Running/dp/B0D481X7MD?crid=2WSPHHNFGSCM1&dib=eyJ2IjoiMSJ9.HUKKydJP8mxdGH7FhTCBwcjj3tO_orIQH7qudEbRmSoat6BnKjGIeuvTK891VpkfrQfGhOp6JASfy3-6RXK3Ok1_1LElpfs5SZ5xMyPlLGvDrK12GM3M454vGGlZbJRT8T5N5ljJBjJ4uw7KY8O05BipaeIWpQiXoiktBVE7oIauQE9NJ9rkMLiOOj2NbXbBwTm2Qx3Fbj7qTlKSoudbV3S4Fq3IgDowidnttSXe1n2eC1orWOnCQPDFwanqS_-CjvVEsLIErV-mlDG6X5fkybr_bUEvLIsp0X_0aHF3lSM.ld-OFxATwBu6XPwT4aUpEmjCqFe9WeXK0HQvoqADk4k&dib_tag=se&keywords=trail%2Brunning%2Bshoes&qid=1761792515&s=sporting-goods&sprefix=trail%2Brunning%2Bshoes%2Csporting%2C124&sr=1-9&th=1&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=ec75487fa3eabaa5a4215dc2356475d3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/ECOHUB-Hydration-Backpack-Lightweight-Breathable/dp/B0DSZS7T8V?crid=1IC5ZJWDYW64C&dib=eyJ2IjoiMSJ9.-DH-DzqCQE5zvnS8u0eee6yJqJQ1NUVO4UZuhkxPlES2UKFLa6bL4y9SI6YWxpK5y6J6MFvGIA_YloJ6iyGvk2kBsSphoS5hjW94lB2NB4WlyGe7szk67IzSJ9MZfyG4qf1GbhqZEMAJrDYEUnaO8A3Vr7iVsT-GxIWzZpaJH8TohVG1PbM85JzGjBUkZW8_7A9DQzfmk1t8Mh1tV7L_2WEN3xLJ7i2TzRGecc4AFA8if_gfrxGQJOXcV3OaFE0_pFLo89j8JiIYdnAnLputtXM9cf2nlJcxJ6a8GpL8W2c.fIcw7ldnIQ-Fb159XklPJ9jN_dy_hQQmyVxqsJlZZ6c&dib_tag=se&keywords=trail%2Brunning&qid=1761792542&s=sporting-goods&sprefix=trail%2Brunning%2Bshoes%2Csporting%2C162&sr=1-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c139d1dcaecf09e8c2767a49fb48fc0f&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Calf-Compression-Sleeves-Varicose-Maternity/dp/B00PZ5HTGS?crid=1IC5ZJWDYW64C&dib=eyJ2IjoiMSJ9.-DH-DzqCQE5zvnS8u0eee6yJqJQ1NUVO4UZuhkxPlES2UKFLa6bL4y9SI6YWxpK5y6J6MFvGIA_YloJ6iyGvk2kBsSphoS5hjW94lB2NB4WlyGe7szk67IzSJ9MZfyG4qf1GbhqZEMAJrDYEUnaO8A3Vr7iVsT-GxIWzZpaJH8TohVG1PbM85JzGjBUkZW8_7A9DQzfmk1t8Mh1tV7L_2WEN3xLJ7i2TzRGecc4AFA8if_gfrxGQJOXcV3OaFE0_pFLo89j8JiIYdnAnLputtXM9cf2nlJcxJ6a8GpL8W2c.fIcw7ldnIQ-Fb159XklPJ9jN_dy_hQQmyVxqsJlZZ6c&dib_tag=se&keywords=trail%2Brunning&qid=1761792542&s=sporting-goods&sprefix=trail%2Brunning%2Bshoes%2Csporting%2C162&sr=1-10&th=1&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7d942fdd0dd29e1d9aab52e92e9d9151&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orienteering",
+    "title": "Orienteering",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/BIJIA-Orienteering-Adjustable-Declination-Mountaineering/dp/B08JPCPDTD?crid=2DTWRQJP6YN0L&dib=eyJ2IjoiMSJ9.bbEEhXianK7bF2mMLWkghYKWGVohU_mKCaFt7R7k9WOV6g3SG8j1t-WyN1CO8jvvaf3xAYCAlSOP8PKywKN0oX9RGBUl5kGLoI5QcW40mHBAEUGOMY6Jge2VI-2YvbMcV9V8WFWcG3gDpKvamTo60POFUbfCnuJ5HINYtjFgR17Tq-oZioSNdV-gFGAIbiMYWS8F6__8N8wJ9tKv-zontEY7l52lC07X8BY4FTn-aG-GScCAupASqSjOcHKihC8djo0AGERYQJbyOWfnEmFRCVh7jhQk3XYVeceBdzrBXWU.V2-6nZbalnTLEnvVNa2w1wfoAC9dlc4Q8dJ189_oGlY&dib_tag=se&keywords=Orienteering&qid=1761792573&s=sporting-goods&sprefix=orienteering%2Csporting%2C114&sr=1-2&linkCode=ll1&tag=newhobbydaily-20&linkId=e4ce3b2cfa6a447af7ebec59e72286c0&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/EVERLIT-Emergency-Survival-Compatible-Tactical/dp/B07BMPMPHJ?crid=2DTWRQJP6YN0L&dib=eyJ2IjoiMSJ9.bbEEhXianK7bF2mMLWkghYKWGVohU_mKCaFt7R7k9WOV6g3SG8j1t-WyN1CO8jvvaf3xAYCAlSOP8PKywKN0oX9RGBUl5kGLoI5QcW40mHBAEUGOMY6Jge2VI-2YvbMcV9V8WFWcG3gDpKvamTo60POFUbfCnuJ5HINYtjFgR17Tq-oZioSNdV-gFGAIbiMYWS8F6__8N8wJ9tKv-zontEY7l52lC07X8BY4FTn-aG-GScCAupASqSjOcHKihC8djo0AGERYQJbyOWfnEmFRCVh7jhQk3XYVeceBdzrBXWU.V2-6nZbalnTLEnvVNa2w1wfoAC9dlc4Q8dJ189_oGlY&dib_tag=se&keywords=Orienteering&qid=1761792573&s=sporting-goods&sprefix=orienteering%2Csporting%2C114&sr=1-30-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9idGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a3c957e8334676a199aa35f68ef6d98e&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geocaching",
+    "title": "Geocaching",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Flying-Horse-Workshop-Containers-Waterproof/dp/B0B3Q57RCZ?crid=NEVTVZW949DD&dib=eyJ2IjoiMSJ9.JBwQhfvhcK69r7Bt-XbGUrVixLmbPmpkdChkCp5s8ePoNTiSPUf7e0fy_eB2frT-sI8JHOCPscDdztk9jKDkoxVrSG03VMOHeOd6qq_FcDHIcPnTM910a0IYvvEERNR8OIrtMOELAVhvx4b1a9iyxCgz3mbobU3JcAU2z4L-3dZGXFagyLv7uhuD47XKcCJx4qNgswDS5tpKHYd7dzLk-0fvGtBt9Vo6T0IFTlypiA48GI5Us5YqaWwUyWiEKJ4SnkQXa4grOSDYnwnSgkpBhbksmVsjePF6TMb26GuUUfo.L2bOtJZFsK0NGVTA2H-JKOAoqpCO9bPAomrhT8QAG3s&dib_tag=se&keywords=Geocaching&qid=1761792602&s=sporting-goods&sprefix=geocaching%2Csporting%2C137&sr=1-1&linkCode=ll1&tag=newhobbydaily-20&linkId=44375b00d8b741a91c98ab7eec2b2129&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/5col-Rugged-Geocache-Waterproof-Storage/dp/B00S8Q4T0A?crid=NEVTVZW949DD&dib=eyJ2IjoiMSJ9.JBwQhfvhcK69r7Bt-XbGUrVixLmbPmpkdChkCp5s8ePoNTiSPUf7e0fy_eB2frT-sI8JHOCPscDdztk9jKDkoxVrSG03VMOHeOd6qq_FcDHIcPnTM910a0IYvvEERNR8OIrtMOELAVhvx4b1a9iyxCgz3mbobU3JcAU2z4L-3dZGXFagyLv7uhuD47XKcCJx4qNgswDS5tpKHYd7dzLk-0fvGtBt9Vo6T0IFTlypiA48GI5Us5YqaWwUyWiEKJ4SnkQXa4grOSDYnwnSgkpBhbksmVsjePF6TMb26GuUUfo.L2bOtJZFsK0NGVTA2H-JKOAoqpCO9bPAomrhT8QAG3s&dib_tag=se&keywords=Geocaching&qid=1761792602&s=sporting-goods&sprefix=geocaching%2Csporting%2C137&sr=1-7&linkCode=ll1&tag=newhobbydaily-20&linkId=8b8e3095e91f056715833f941d2d4460&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Master-Magnetics-Telescoping-Retrieving-07228/dp/B0000DINDG?crid=NEVTVZW949DD&dib=eyJ2IjoiMSJ9.JBwQhfvhcK69r7Bt-XbGUrVixLmbPmpkdChkCp5s8ePoNTiSPUf7e0fy_eB2frT-sI8JHOCPscDdztk9jKDkoxVrSG03VMOHeOd6qq_FcDHIcPnTM910a0IYvvEERNR8OIrtMOELAVhvx4b1a9iyxCgz3mbobU3JcAU2z4L-3dZGXFagyLv7uhuD47XKcCJx4qNgswDS5tpKHYd7dzLk-0fvGtBt9Vo6T0IFTlypiA48GI5Us5YqaWwUyWiEKJ4SnkQXa4grOSDYnwnSgkpBhbksmVsjePF6TMb26GuUUfo.L2bOtJZFsK0NGVTA2H-JKOAoqpCO9bPAomrhT8QAG3s&dib_tag=se&keywords=Geocaching&qid=1761792602&s=sporting-goods&sprefix=geocaching%2Csporting%2C137&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=330a3971b14f27d88aa444da0129b0a0&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "birdwatching",
+    "title": "Birdwatching",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Vortex-Optics-Crossfire-10x42-Binoculars/dp/B07V3LB5DN?crid=3OJRDUFUGZDW2&dib=eyJ2IjoiMSJ9.athSD1dAE0E0JdbgkrV-yswXymqQvM3w1Z3i0P4zKA4ywRLNY2v7zXjYEiQgNpPwNV1rkFFLvsJP6HtQokT1I6RTAbcOj1AjzA236PBF03VfBf2G_mxNQmuuerhRpxYn36LRZOSZE6_-FiU6CgTYzCBOPuBP5jA5WmpYRIvW2PRNfyzRBNvhc3UMPmhGf5nWQFChhAOkak7Lteqxx1gO0OT6m3Db2qj24mKyOJpUDpo.S46JMnQtNK97TPqhh0DmVvS1TQtk7rmXl6qdEehjDd0&dib_tag=se&keywords=binoculars&qid=1761792655&sprefix=binocular%2Caps%2C169&sr=8-3&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=dad7baf73ec49f718828151ab215a277&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Vortex-Optics-Crossfire-12x50-Binoculars/dp/B07V4M7LTY?crid=3OJRDUFUGZDW2&dib=eyJ2IjoiMSJ9.athSD1dAE0E0JdbgkrV-yswXymqQvM3w1Z3i0P4zKA4ywRLNY2v7zXjYEiQgNpPwNV1rkFFLvsJP6HtQokT1I6RTAbcOj1AjzA236PBF03VfBf2G_mxNQmuuerhRpxYn36LRZOSZE6_-FiU6CgTYzCBOPuBP5jA5WmpYRIvW2PRNfyzRBNvhc3UMPmhGf5nWQFChhAOkak7Lteqxx1gO0OT6m3Db2qj24mKyOJpUDpo.S46JMnQtNK97TPqhh0DmVvS1TQtk7rmXl6qdEehjDd0&dib_tag=se&keywords=binoculars&qid=1761792655&sprefix=binocular%2Caps%2C169&sr=8-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=e0a6e95a283c07352f75d6a4776d2629&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Vortex-Optics-Viper-Prism-Binoculars/dp/B00ZP0JW4U?crid=TAJ2YW7DGJE5&dib=eyJ2IjoiMSJ9.3E2FFYBAFcje23GbSlhDgMqAWSXKykhUMCQnVwJZlncsExSw1q6mYh1bYA42lHpQwYH1xvj_yQkPHozW87hYs6x-hByJOIneOdIZMg8irFjRNpCfcCEn81qiChJqqnYfBpVE2Yd00FE3UtPfK6DSDNxUAUuoW4K9WxHusgpVJIPPWGA7RQeK8MYQcIVn-i-nRQavD4BJAqryydH8ivCYL6RS7n4Plr8W3OVTD-A28u8.5TDEtE6cguPrklsAEQ7G5No8iaWLriydExWtkNUklYs&dib_tag=se&keywords=binoculars%2Brazor&qid=1761792689&sprefix=binoculars%2Brazor%2Caps%2C135&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7d9679592d2d22c83fd44dac69fad2da&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "butterfly-watching",
+    "title": "Butterfly watching",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Insect-Lore-Butterfly-Growing-Kit/dp/B00000ISC5?crid=2MIW4G5WMMZY0&dib=eyJ2IjoiMSJ9.v0ZPgRp-p5FnD11rzEQZjXT7ScF09eM2WLsINIYpgQFYR9wd5L7EUyHOKYuOUo5JRElpuhh1CvC1foklbN4z4nmSyHzrUQl6EodEL3huJgob_uw2-iTSEwXzv-gZnVCq8G2fBx3_SzlSQHz_jLApjP2HW66bitmGrEuAjGNn2iVReFA8_we_YTTtlZvF5RCRiizbDx7U3vi7osQ_kyzD6BNHDO_VJjtSPQc4v5WygXA.B5JkkRr3zqNyjHeXVTm_2oXb3G6G4sdPGPna8nUO-YA&dib_tag=se&keywords=butterfly&qid=1761792709&sprefix=butterfly%2Caps%2C158&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=589fa11563b3ffb14f399744e74807f5&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/RESTCLOUD-Insect-Butterfly-Handle-Extends/dp/B07JZ5LL7K?crid=2MIW4G5WMMZY0&dib=eyJ2IjoiMSJ9.v0ZPgRp-p5FnD11rzEQZjXT7ScF09eM2WLsINIYpgQFYR9wd5L7EUyHOKYuOUo5JRElpuhh1CvC1foklbN4z4nmSyHzrUQl6EodEL3huJgob_uw2-iTSEwXzv-gZnVCq8G2fBx3_SzlSQHz_jLApjP2HW66bitmGrEuAjGNn2iVReFA8_we_YTTtlZvF5RCRiizbDx7U3vi7osQ_kyzD6BNHDO_VJjtSPQc4v5WygXA.B5JkkRr3zqNyjHeXVTm_2oXb3G6G4sdPGPna8nUO-YA&dib_tag=se&keywords=butterfly&qid=1761792709&sprefix=butterfly%2Caps%2C158&sr=8-7-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a6290d276bbbe9a92dcd247cde4ccc4c&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildflower-identification",
+    "title": "Wildflower identification",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/National-Geographic-Pocket-Wildflowers-America/dp/142621281X?crid=1HUCE08E3B274&dib=eyJ2IjoiMSJ9.Fodj3wl87LQLmZQhbQ8xtlgEZjKiI1tf36CkAhwWFnnahyuYWxRKD93kX9WValGGztyRxIRzJ02oFrJcLmwlo2o7bb6144iBD4LxMqLF77ljb3TuCpY3Aho1USQ-zPVcXFRSTOuBahUhJqyt2Gcxx-qCdsXnu_b8mrhcfFK1l4xoTKXhKGWBaYjQnL3NDJtRzWB__E6D7CWN1oJzNtANQFieIe7BXFllvl6k72Mptk8._qaJSorLdI4AmGOD8SGw6sYM9PRIIaHIdcbB4HroJQQ&dib_tag=se&keywords=Wildflower+identification&qid=1761792735&sprefix=wildflower+identification%2Caps%2C138&sr=8-1&linkCode=ll1&tag=newhobbydaily-20&linkId=2333b01af0f4ebe209a9d38eb74488fd&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mushroom-foraging",
+    "title": "Mushroom foraging",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Surfin-Spores-Mushroom-Monotub-Refill/dp/B0D8JV1ND8?crid=2S7Q3HGTAW4A8&dib=eyJ2IjoiMSJ9.9Kf_rBkWrnJKHYOa58xiy8rn5vg57C7HbuQ7RxCinKAzFqRyyvGUDbvFzzNpRAOzNVqdBo86S6xmuGOUzIkDhln4xyLaVcjgn0aWCsE6L5LN9VkVtKAIGaClMDhYo64f73wMjrj6p4tWckxp25vmeRfr0DuOgwBOBFUdGXq6E0yAPAtKv4ZSPLGVr088Hm9wFgIV78Yoa0MZrZQRpSs3UuTuAyN6xrBf0yu52Jch5qy2FqkWZElXhU0nstRydyNYj0Ewlt10CvfCCHPEGqFF-rLcNVkk4WI6iQJzR-dFlXs.Cq9cbnQENZOynSO2y8bPKpc1sLCHYWz_zfMGyb_sACA&dib_tag=se&keywords=Mushroom%2Bkit&qid=1761792754&sprefix=mushroom%2Bki%2Caps%2C158&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=28f16f92d22c232707d654a454c26535&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Back-Roots-Mushroom-Mushrooms-Gardening/dp/B00TUYGRU4?crid=2S7Q3HGTAW4A8&dib=eyJ2IjoiMSJ9.9Kf_rBkWrnJKHYOa58xiy8rn5vg57C7HbuQ7RxCinKAzFqRyyvGUDbvFzzNpRAOzNVqdBo86S6xmuGOUzIkDhln4xyLaVcjgn0aWCsE6L5LN9VkVtKAIGaClMDhYo64f73wMjrj6p4tWckxp25vmeRfr0DuOgwBOBFUdGXq6E0yAPAtKv4ZSPLGVr088Hm9wFgIV78Yoa0MZrZQRpSs3UuTuAyN6xrBf0yu52Jch5qy2FqkWZElXhU0nstRydyNYj0Ewlt10CvfCCHPEGqFF-rLcNVkk4WI6iQJzR-dFlXs.Cq9cbnQENZOynSO2y8bPKpc1sLCHYWz_zfMGyb_sACA&dib_tag=se&keywords=Mushroom%2Bkit&qid=1761792754&sprefix=mushroom%2Bki%2Caps%2C158&sr=8-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=4b77309a87b0fa5b3fde2e8203b3949a&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Back-Roots-Miniature-Mushroom-Mushrooms/dp/B0F3HVMWQ5?crid=2S7Q3HGTAW4A8&dib=eyJ2IjoiMSJ9.9Kf_rBkWrnJKHYOa58xiy8rn5vg57C7HbuQ7RxCinKAzFqRyyvGUDbvFzzNpRAOzNVqdBo86S6xmuGOUzIkDhln4xyLaVcjgn0aWCsE6L5LN9VkVtKAIGaClMDhYo64f73wMjrj6p4tWckxp25vmeRfr0DuOgwBOBFUdGXq6E0yAPAtKv4ZSPLGVr088Hm9wFgIV78Yoa0MZrZQRpSs3UuTuAyN6xrBf0yu52Jch5qy2FqkWZElXhU0nstRydyNYj0Ewlt10CvfCCHPEGqFF-rLcNVkk4WI6iQJzR-dFlXs.Cq9cbnQENZOynSO2y8bPKpc1sLCHYWz_zfMGyb_sACA&dib_tag=se&keywords=Mushroom%2Bkit&qid=1761792754&sprefix=mushroom%2Bki%2Caps%2C158&sr=8-8&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=e1d0f8b3d7f396886b8f30c9effced72&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Mushroom-Grow-Kit-Magic-Bags/dp/B0B1J9XLRV?crid=2S7Q3HGTAW4A8&dib=eyJ2IjoiMSJ9.9Kf_rBkWrnJKHYOa58xiy8rn5vg57C7HbuQ7RxCinKAzFqRyyvGUDbvFzzNpRAOzNVqdBo86S6xmuGOUzIkDhln4xyLaVcjgn0aWCsE6L5LN9VkVtKAIGaClMDhYo64f73wMjrj6p4tWckxp25vmeRfr0DuOgwBOBFUdGXq6E0yAPAtKv4ZSPLGVr088Hm9wFgIV78Yoa0MZrZQRpSs3UuTuAyN6xrBf0yu52Jch5qy2FqkWZElXhU0nstRydyNYj0Ewlt10CvfCCHPEGqFF-rLcNVkk4WI6iQJzR-dFlXs.Cq9cbnQENZOynSO2y8bPKpc1sLCHYWz_zfMGyb_sACA&dib_tag=se&keywords=Mushroom%2Bkit&qid=1761792754&sprefix=mushroom%2Bki%2Caps%2C158&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7ddb2451226862d8da139a4a10418d13&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Original-Boomer-Shroomer-Inflatable-Monotub/dp/B0BMDMNG3D?crid=12J2G9U3AZIOL&dib=eyJ2IjoiMSJ9._CMVyiK-TzPXFrroGyEjmV_VIJCS6qa1FDLYZJt5xlFEEOno0ra_M6G6oNFr-2zZh2TVea6m3n5hhmCBY3SQhxiYc07gUD5anooocL-OSxEqBIY71ms1IFjx-rC0fn1-YqkV0BJu3Uj2x5X_JMVrU4DaX1tdMZeJgUCQqzos9AWCmNl8epVZs8NKRfE6_Q_V1dnpG8Tk4X-t4iY3c6pCZiUKtLM1yw4va0hw7EA8pJUyCIoBmUuoOWysMjJy1r0vI1WTZuoGtY3-mN4s8RvRQwbMsROT7s6C8A1Yq7nUcvI.spDq11ORk5cbfW278G_2u8tZtudg0FyeBeJrlEP29N4&dib_tag=se&keywords=Mushroom+kit&qid=1761792801&sprefix=mushroom+kit%2Caps%2C183&sr=8-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=6d25894ecd94fffed6c280c3566660fc&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rockhounding",
+    "title": "Rockhounding",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Esterno-Rockhound-15-Piece-Chisels-Accessories/dp/B0BVSQ7XLM?crid=1AN4OM2VZ3ILL&dib=eyJ2IjoiMSJ9.3ecWb1YBLCB5K6Vj2hHyBjEDKGOh2SF_wkpmvt2V-XlBPqYWwo2R_IYd2A7AHo-kWjpd53Rm9wN81VSll0ZIcmIpNIe1DbYUV4ErAfQPWbOdqNjyKV9mcAMn0pvBxuEwQn_iVIXFwU8CmXMXrIbKebUVJty5r6BzKPa5spLhlGOc9D0xRmVJZOTUALb1eDleANXdCt8yTmg-aaQL5Fa2ISG-CYilKosTcNE4JuhFAh57O4gNYhRGFRRf-Kk_QRtYDDgtjDcdTBqLfR5dfHCos1Ke7rbjl1zJxuMhIeRgLnA.Ug2Ca-XrjopGUQyoMTemUJNrwAfBaOqrhm9USRAjRHg&dib_tag=se&keywords=Rockhounding+kit&qid=1761792826&sprefix=rockhounding+ki%2Caps%2C135&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=48cb9bcc1dc65757cda1703edc261752&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/VIYUKI-Christmas-Kids-Rock-Tumblers/dp/B0C6K3DPPH?crid=1AN4OM2VZ3ILL&dib=eyJ2IjoiMSJ9.3ecWb1YBLCB5K6Vj2hHyBjEDKGOh2SF_wkpmvt2V-XlBPqYWwo2R_IYd2A7AHo-kWjpd53Rm9wN81VSll0ZIcmIpNIe1DbYUV4ErAfQPWbOdqNjyKV9mcAMn0pvBxuEwQn_iVIXFwU8CmXMXrIbKebUVJty5r6BzKPa5spLhlGOc9D0xRmVJZOTUALb1eDleANXdCt8yTmg-aaQL5Fa2ISG-CYilKosTcNE4JuhFAh57O4gNYhRGFRRf-Kk_QRtYDDgtjDcdTBqLfR5dfHCos1Ke7rbjl1zJxuMhIeRgLnA.Ug2Ca-XrjopGUQyoMTemUJNrwAfBaOqrhm9USRAjRHg&dib_tag=se&keywords=Rockhounding%2Bkit&qid=1761792826&sprefix=rockhounding%2Bki%2Caps%2C135&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8aaa0bbb83d622b869e5b818ea31dd10&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fossil-hunting",
+    "title": "Fossil hunting",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/DANCING-BEAR-Prehistoric-Including-Paleontology/dp/B0B7FKC5VK?crid=3PB8T9RHQR8FK&dib=eyJ2IjoiMSJ9.nvkcwe64a87foSq2Jp3n_PjXMcQ0S438-HXRtyobCnwkMv-TxowIgnjUvFuGV_Xepd0zuXk2U4fw1KINspMv4Xvupztla5bJvishCphVnb20dTHWJpdsh_YujD3FTab4vxLjC_ijjv6KE8xiw3KLhXDSiWw4ZXLhBZvejUgOfQEn4NmwZ7wcwoljDOaCeqU1LBK4JUKcmu-UjDLw0W2eQKEb8DrIZlwQjAPpMNaKKIBxpT_cIYrvxg4-yZFhzqNrUQxdu5fLNXM8Or-AJaIs3YN6LUOe6tj__7UvBmqel4w.1dC6ipGe_l4v0SJBvJ51O92mcrRfSlVtVVL5y99M220&dib_tag=se&keywords=Fossil+hunting+kit&qid=1761792859&sprefix=fossil+hunting+ki%2Caps%2C126&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0d6842ee5855e4ef1f75a36295be27c4&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Geology-Hounding-Prospecting-Equipment-Multi-function/dp/B0B1PMDHYN?crid=3PB8T9RHQR8FK&dib=eyJ2IjoiMSJ9.nvkcwe64a87foSq2Jp3n_PjXMcQ0S438-HXRtyobCnwkMv-TxowIgnjUvFuGV_Xepd0zuXk2U4fw1KINspMv4Xvupztla5bJvishCphVnb20dTHWJpdsh_YujD3FTab4vxLjC_ijjv6KE8xiw3KLhXDSiWw4ZXLhBZvejUgOfQEn4NmwZ7wcwoljDOaCeqU1LBK4JUKcmu-UjDLw0W2eQKEb8DrIZlwQjAPpMNaKKIBxpT_cIYrvxg4-yZFhzqNrUQxdu5fLNXM8Or-AJaIs3YN6LUOe6tj__7UvBmqel4w.1dC6ipGe_l4v0SJBvJ51O92mcrRfSlVtVVL5y99M220&dib_tag=se&keywords=Fossil+hunting+kit&qid=1761792859&sprefix=fossil+hunting+ki%2Caps%2C126&sr=8-8&linkCode=ll1&tag=newhobbydaily-20&linkId=8ed0f1be8a1a45ee7482ee6a3fab426d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stargazing",
+    "title": "Stargazing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Gskyer-Telescope-AZ-Astronomical-Refracting/dp/B081RJ8DW1?crid=2KHM95Q6KBBO&dib=eyJ2IjoiMSJ9.RTJS8UzFGC-TOBJpHY9KTQYs1dWuHStU-1mfKJZe-De8HgDbj8ioUlvxR81hORiOegZtzgctS5Y_ZWtYrIQ6X7zLyHrqWocAc1jismH7yjftw8usB7y8Li3B90BZziedADICwHPsTPitTf_PMjuxBopR57-mTN1SMkRFnVAUPr_AqJk-yEcT8lwfWZ1I1ed37qZYSvWscH9KTJdYcd_VuHAUJVN3FYuiEiCc4JjcxlA.fzrSlVd-2CrokvmBQxFzD6-lFUzSLZF1ucMiY999Fr0&dib_tag=se&keywords=Stargazing%2Bkit&qid=1761792888&sprefix=stargazing%2Bki%2Caps%2C139&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=ac338cfb66caf1f56116ae652b26d4d8&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/National-Geographic-Stargazers-Atlas-Ultimate/dp/1426222203?crid=2KHM95Q6KBBO&dib=eyJ2IjoiMSJ9.RTJS8UzFGC-TOBJpHY9KTQYs1dWuHStU-1mfKJZe-De8HgDbj8ioUlvxR81hORiOegZtzgctS5Y_ZWtYrIQ6X7zLyHrqWocAc1jismH7yjftw8usB7y8Li3B90BZziedADICwHPsTPitTf_PMjuxBopR57-mTN1SMkRFnVAUPr_AqJk-yEcT8lwfWZ1I1ed37qZYSvWscH9KTJdYcd_VuHAUJVN3FYuiEiCc4JjcxlA.fzrSlVd-2CrokvmBQxFzD6-lFUzSLZF1ucMiY999Fr0&dib_tag=se&keywords=Stargazing+kit&qid=1761792888&sprefix=stargazing+ki%2Caps%2C139&sr=8-3&linkCode=ll1&tag=newhobbydaily-20&linkId=5c047bb3ff332fc27ef97a9e6f1b8c2f&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Telescope-Newtonian-Reflector-Telescopes-Astronomy/dp/B087CRF6CT?crid=CVPVOO6RSW2D&dib=eyJ2IjoiMSJ9.zdmmZiohwL8K566d8rThIDAuF3CpxrabinItxPPrR7_Tg5DPNmoJrWLQrSDDC_5BOXkWmoeuaGAApxi1euTpTOo16KYQyDZ2bNKEj_gEcEm-2vvU91ecZb0UHYrJSMWEaiPtxOUD-canpJs2l7S6gAXSTkv0Dk2LRBjEBP4hcmDUzDOilSqhxel_eaJbjsUzWnZ3w8h6yZ7_dPIHXGEyMoprR1yGCnZudLi8U1BN68Q.t7MJrRFOsSERfzhxaaIIdjHP6fEWCiTqt8_TUloA0vA&dib_tag=se&keywords=telescope&qid=1761792914&sprefix=telescop%2Caps%2C190&sr=8-17-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=43a4837fc532369d86cda0270656b266&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/DWARFLAB-Dwarf-Smart-Telescope-Auto-Tracking/dp/B0FHP6K4BK?crid=CVPVOO6RSW2D&dib=eyJ2IjoiMSJ9.zdmmZiohwL8K566d8rThIDAuF3CpxrabinItxPPrR7_Tg5DPNmoJrWLQrSDDC_5BOXkWmoeuaGAApxi1euTpTOo16KYQyDZ2bNKEj_gEcEm-2vvU91ecZb0UHYrJSMWEaiPtxOUD-canpJs2l7S6gAXSTkv0Dk2LRBjEBP4hcmDUzDOilSqhxel_eaJbjsUzWnZ3w8h6yZ7_dPIHXGEyMoprR1yGCnZudLi8U1BN68Q.t7MJrRFOsSERfzhxaaIIdjHP6fEWCiTqt8_TUloA0vA&dib_tag=se&keywords=telescope&qid=1761792914&sprefix=telescop%2Caps%2C190&sr=8-14&linkCode=ll1&tag=newhobbydaily-20&linkId=b541bc30465ac9d74509c64827d8a521&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Celestron-11069-Computerised-Schmidt-Cassegrain-Technology/dp/B000GUFOC8?crid=CVPVOO6RSW2D&dib=eyJ2IjoiMSJ9.zdmmZiohwL8K566d8rThIDAuF3CpxrabinItxPPrR7_Tg5DPNmoJrWLQrSDDC_5BOXkWmoeuaGAApxi1euTpTOo16KYQyDZ2bNKEj_gEcEm-2vvU91ecZb0UHYrJSMWEaiPtxOUD-canpJs2l7S6gAXSTkv0Dk2LRBjEBP4hcmDUzDOilSqhxel_eaJbjsUzWnZ3w8h6yZ7_dPIHXGEyMoprR1yGCnZudLi8U1BN68Q.t7MJrRFOsSERfzhxaaIIdjHP6fEWCiTqt8_TUloA0vA&dib_tag=se&keywords=telescope&qid=1761792914&sprefix=telescop%2Caps%2C190&sr=8-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=3134c1c36b77b988f1c26178bc452fc6&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meteor-watching",
+    "title": "Meteor watching",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/DWARFLAB-Dwarf-Smart-Telescope-Auto-Tracking/dp/B0FHP6K4BK?crid=CVPVOO6RSW2D&dib=eyJ2IjoiMSJ9.zdmmZiohwL8K566d8rThIDAuF3CpxrabinItxPPrR7_Tg5DPNmoJrWLQrSDDC_5BOXkWmoeuaGAApxi1euTpTOo16KYQyDZ2bNKEj_gEcEm-2vvU91ecZb0UHYrJSMWEaiPtxOUD-canpJs2l7S6gAXSTkv0Dk2LRBjEBP4hcmDUzDOilSqhxel_eaJbjsUzWnZ3w8h6yZ7_dPIHXGEyMoprR1yGCnZudLi8U1BN68Q.t7MJrRFOsSERfzhxaaIIdjHP6fEWCiTqt8_TUloA0vA&dib_tag=se&keywords=telescope&qid=1761792914&sprefix=telescop%2Caps%2C190&sr=8-14&linkCode=ll1&tag=newhobbydaily-20&linkId=b541bc30465ac9d74509c64827d8a521&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Canon-Full-frame-Interchangeable-lightweight-3380C132/dp/B086TTTZR5?crid=2F2EOP7JFM161&dib=eyJ2IjoiMSJ9.iPh1EGgz9rx01reh6cjUz_QXKkjqUQ-P0TTbXpvJXF2T_YH6gCjDz98nA0CrpFstWPd8tB4rf3bluB--dj9s7nCH7D33smLKn4BKAhrlHuv495y2793JEo5aRT3iaOT8Pc57oP338sPqK3LNO2M63G4Tf7NrLaSjZCM4kuyxRd9GwUKpMpbFFl90Wf49IM-fVdZdQszCbppfR-DgqQHCVYF9ez9wkEsV9uK3Ax0nU50.09PIBgqfeUUVA5ZUvP3xDLv7xA2ip50x6nJTF-N9ZtE&dib_tag=se&keywords=long%2Bexposure%2Bcamera&qid=1761793007&sprefix=long%2Bexpos%2Caps%2C146&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0b8660dd8c970961675876cea8aaa5a4&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aurora-chasing",
+    "title": "Aurora chasing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Beyond-45th-Parallel-Beginners-Mid-latitudes/dp/B0D4TNV6GX?crid=1VG3V1MG9AG3X&dib=eyJ2IjoiMSJ9.whkNbGCCaelS7TFxcL4PJ_IggW9oJLx_k05l7vjPJkYtRo3Sii4-2GVReg12mMpmIyb0GY0Kt2dlLrbJIbHFVy31FVAuxpov_LuCux61Z-8do2ucsgfLh9JWTnv1ionCxkpNs1wLuUnXGFwUnQlojwHYBpyeBB8oFgm6hxzyXZ5oWxBeek2of5thl2dLJYsaXT8nATkak3xcnmdukcxOTZ-6kREj9NLZXaj7unRi0mI.PdFSSyizndg-46zWauDErGHwp1pTqh0IQlw2ycD5jMs&dib_tag=se&keywords=Aurora+chasing&qid=1761793044&sprefix=aurora+chasing%2Caps%2C151&sr=8-1&linkCode=ll1&tag=newhobbydaily-20&linkId=35c9e1061e80fc87c531064cb3600235&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "camping",
+    "title": "Camping",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/TETON-Sports-Internal-Frame-Pacific/dp/B09DRD38DY?crid=OLXUNRG41L0Y&dib=eyJ2IjoiMSJ9.fzoEGPHFd_CDVmjuBg2DxXmYibATXlHAzM2BRIPrTy6qrgJH3K260Pt-K79nahGjY7PID50zcnbBuDHcSAEHWwY10RV9kSanME6TohxAv1kvRO_EPzejpJmlLfEPqsHABc-_haEi_1sMHErOzNm5tawWwgeV0XUM_wWtZCRbPmQF2rPV4wfrS1yNg0IYNsvfLWN1iXLnOX3niYpu5W4w5DxvqbpZfq2XVXW0LDDvFt53rm00N7mZaGi7jMg5qXfKcaWWbp8lBKB3oCxkajoZGbYhycJ6d3mPHRK-wGlIK9g.74c1ku1xp4XFk8htDSeVPzwbpnE-G5aVPs6mEJMXOSw&dib_tag=se&keywords=Backpacking%2Bbackpack&qid=1761792305&s=sporting-goods&sprefix=backpacking%2Bbackpac%2Csporting%2C126&sr=1-1-spons&ufe=app_do%3Aamzn1.fos.9fe8cbfa-bf43-43d1-a707-3f4e65a4b666&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=2036c13c7c3874105196d400ea814f66&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/ZOOOBELIVES-Degree-Hydrophobic-Sleeping-Adults/dp/B085J2M1VT?crid=E71QFDNN8WKC&dib=eyJ2IjoiMSJ9.d5SDbvgcOU-YIOUGuCnlwQ0jA6RvuWKkk_7XlPNcFfnPud_MFGGpqvoNtFY28_yOd98ms2UN84i8gWEgqgpmMHQZqq1OBUM5K-0hbZfQdfBa4slWQwbZNu3cQAaP0dn7bbshRFJTG8r0aTB3ajCUcFAqA28jc95fIfDVTIVwLB7QiT57hZCtO5BLR9LxuTKRSDhYcZRRQl3OT5L4p5GjVmcx_7lL6B8pey4rfQE_Bm72WVk3bAYQEUHVVaVC8FORtjffoL9wuqpoGNZpfFISzx8xMdj3OW02D8Oal8xo-qw.A2MMz-nnNEmEZFTiKknpiXRcmaADT5LVBmerh5k6RtE&dib_tag=se&keywords=Backpacking%2Bsleeping%2Bbag&qid=1761792323&s=sporting-goods&sprefix=backpacking%2Bsleeping%2Bbag%2Csporting%2C132&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a39b68e680748825639e2441315de7e3&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Ultralight-Sleeping-Gear-Doctors-ApolloAir/dp/B08D8VZPDL?crid=1CU7U0NMPSSLG&dib=eyJ2IjoiMSJ9.b23FPq356evHEzS1E6h9jl1a5H5-t1-T1vNQmExdOINDlsrL86xkcrRxQ1F9s2_Qh0a6YxdTdVOsAcBwDAAv66Sk8SND_KqQC4jhpp987EMMJMs9c7NH7yoLu3_lUwPqwlya6kIEs9reNiA24sfrvcTLQPTD2fkk6XuVuPo3XZcXuyUGMsnXUbk41uGhr6WJDbZMYGTaIVUjbTEt0AEVVVktCnUfNMt1tpFuyA6OSFnfSXP_akUDspXE0O2iP-U5OJHsQXH1XlviHPvGlVwcrT9IqeHLxueMzaUCueQjfuQ._o_tDKPZdEI9kTY1obft0LMrbjhG3_eoyiJSUC8Hd8w&dib_tag=se&keywords=Backpacking%2Bpad&qid=1761792335&s=sporting-goods&sprefix=backpacking%2Bpa%2Csporting%2C112&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=d8a977afe65c4e30139491070312b61e&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Fire-Maple-Personal-Equipment-Portable-Ultralight/dp/B07F2VP353?crid=1CAR4660UTGDB&dib=eyJ2IjoiMSJ9.hGyvKdzomNv0EwL-LJS6iJqHaGaBM7t4h7IvzDDNU5s5QUbJPnk5QM2XA29VXbWfhNOUkyGcL9Q5gytPQJI9p1GupK-hjeNbaCXZxy7Sb22tDtqyQAdftjQSCDie4D1mfH_taUDtNIqSEtJAZgODDWBLRxzTGlrbqualtnVbIr96BlJoJyvcXTO8tXR5tUQ3AtnqA6NOUS1Z_9fC0kPRCY2xP1KYs7GTrQy_GhgbVqL8T3RjaiEDIaA-C5BSL9cWBZPelI0G9RjqboOW_otvdSyESv0CjT0HB5TRWJD3AMw.qbtK6oiJ6x-lk6GzegHg1cBmntJBZgnl0TPIu7v67Jk&dib_tag=se&keywords=Backpacking%2Bstove&qid=1761792348&s=sporting-goods&sprefix=backpacking%2Bstov%2Csporting%2C115&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9e7360401401770fba0b983d9c197746&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Night-Cat-Backpacking-Lightweight-Mountaineering/dp/B094FZMYGF?crid=2JLS35N5UEXMM&dib=eyJ2IjoiMSJ9.fSBbhN6-22Z7D37U7cQYjNtZN39S7AZdbNKD6Dk2LpcLH1vmkYPDaQVntVHJDEelUbLDw0xutyPW49g_l--xNR83K-cAIbU0DpDjUCZfaII4Soidj_GPzzLk_sZemptd9E1U942v93gPzw_3ZwrsRhaU0rC3TuxEMdIjvtgSn64q3PJgHCk4JNArZiAjTPIOTnG7t2zbu0_DndiQ-1jiNmYwSTEb6uV99g1ncQEI_A2TANovzJhFMw7breUMaBZhvD1ThXbDFnVqY_Pe_RCjQc4AZaD3lKKmoFg9M-Q5ZlA.N4dex7y61teEy1UOkqVNpWL4inrL0IJPM4r6wfMMPTQ&dib_tag=se&keywords=backpacking%2Btent&qid=1761792390&s=sporting-goods&sprefix=backpacking%2Btent%2Csporting%2C116&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=94bb96e0d59bdc829732d1ebeecf6d74&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/TiTo-Titanium-Ultralight-Portabale-Backpacking/dp/B07NR2Y6FY?crid=2IY25STPCCADK&dib=eyJ2IjoiMSJ9.XNazhSwkLuzDazBqSX9TqVYKTvNXLR0StJZ9Q_mQU5NWrAhgHHiWQ5w8mXaRwYlRBijLjoi-42OP6nT2Zdh3gJCMIHlgrT8LYzx0pXFdsUoFB0gHAb7iXSgsmsDG6UArVsp_vfryj8HTJOAxOC8VM_ZtU6WLML1s39NTG2DWHCwFWExVfGgmtei_Mm9GClhi76PGR2v-9hvQni7GVGeriyKtQb1JlNRLdAGNjoCBNSroxgLaMcPcGgmmHbIvTWSs8yhM4FmQKa6wLicYYyqlkL8h4WqlBoVevk4TFdayKcg.q1f_d81Bbh-40fxQTpLQaaggDhPImgsJvP7kpc2drcU&dib_tag=se&keywords=backpacking&qid=1761792435&s=sporting-goods&sprefix=backpacking%2Csporting%2C149&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a68756b15811f1bd69e160da8667f309&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Mountain-House-Emergency-Survival-Servings/dp/B084GVLG9B?crid=3IE9UCJCDV4DW&dib=eyJ2IjoiMSJ9.ZJqOSxKCAoTcdTq-0XCOLHVFka44vdQ4CSXbpzn1pueRHQPCJ0Uz0pDA-wVeP5BTkOZ_2bw9uL0dDJcKgALlgZMZzEaFwPuq7umntBZiJmWvTs3ElC1bGM21JpBSkc1_XTei5W_HM_LY64cSbP18i9ovhZR4s3HzgzXm0izba4zQIPUgMNDoxH6Vk49bb3UXRufXublkm8z2VYeiioMeBtEoIbATCih-PHR9JQ6cqrnTErPXrd90d4Ydw9IZNCCdkGIXlCsDFUH_9FgUmrQvAc0dpoHzlPUoWLFKfSyYuJQ.yo1FwuE2paAEWPgoVDSoe2u3AZ80H6uAQd0BALI8Iz4&dib_tag=se&keywords=backpacking%2Bmeals&qid=1761792376&s=sporting-goods&sprefix=Backpacking%2Bmeals%2Csporting%2C122&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=17420fa6f88fd64cf36dc756bd8f1667&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Waterdrop-Portable-Filtration-Emergency-Backpacking/dp/B086QNLBB4?crid=2TR214WB6SI2X&dib=eyJ2IjoiMSJ9.6FzHRZ2S0XiXAbyFsuFmCG0Zh3PEuLB-cVB5C08J1nkLWQgA78Yyw806zwfp_z-dkm3JOMeUfWRHFll0rvxdLKy2aFj9NfZ82JdUNyoR4l0oqhumNYtIu-I-C5f9Px67SjBv7wdegD_kPG752XSBBD_regdoRu2A0f38h2iz9IFa32KbqylnxulFr5G6UVVbc4f3kBMEG8IhzbSBk63JcFORjrOmqZsTJyvWFb_9nU4y4K43ymVwMFgj3D2G4e7ziuAva-iwJQi7NVvM5Jls4Q23s1OpUj5RCTRNXdH0wgQ.FB1xq9d9hAQBWCA25fxDk9sUmC7vB108au4TTjCm9zM&dib_tag=se&keywords=backpacking+water+filter&qid=1761792462&s=sporting-goods&sprefix=backpacking+water+filte%2Csporting%2C118&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8903164c68ad0fc88e3c98172b9cc6ef&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "car-camping",
+    "title": "Car camping",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/D-Hive-SHORTENED-LENGTH-Unbeatable-Durability/dp/B0CFLXKBG4?crid=M2T0NTHXZN7T&dib=eyJ2IjoiMSJ9.n6p5LS3zWL97d4TX63xRFozzZBrT6SITcssrKlKfvh4Vxb7XB2aB1Q_VC49pJ_wpVt_Tl5bBsWHAcY5Yk64dsvGxbiwvPHpiuXJQ1IqpdVyYVRgAjAxsV6vsPdIkxyVpNFqEJwFv_PvLqBqWcZHrffT_lB1Ao7ckzWr3GmvKjKJn7Wbi5PU8Xd1mmIvld_5Eaih9cy9NwUEvVJCC8RX_Kxx9lNm_YRsNnS8vrwnPPH1Saw70j8_aYODExrVPAnDOPBQxnWAw3CFMbdN1qChKSOvJ4Nr0Rz8TQHPYmOzKgoo.5mCXxdyNIFi8J9xAMkASLz5Iv9HxyeFL_FgX7FcD7tg&dib_tag=se&keywords=car%2Bcamping%2Bkit&qid=1761793070&sprefix=car%2Bcamping%2Bki%2Caps%2C148&sr=8-5-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a6b2d03c36a403ba46c4801410a9be38&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "overlanding",
+    "title": "Overlanding",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Boulder-Tools-Heavy-Rapid-Deflator/dp/B075G1LJQ1?crid=3SFH35LU9RX4A&dib=eyJ2IjoiMSJ9.iyPLd407MnVPZ29jjAr8QqFMP6xXGGlpqzIYX6Vn24mYUAtM-YdpLtCS4eIASy2DQsb1wN_mMjW0S2CGFUAjTrBCE7fHdt3vIX4rZkR5vmYXJhxjiZw5V7O0I3plRvsZKOJo6nvwp6e0-yNfGOcIq79UZi3aV2bpJC0miMId1MkBunFgxVTHUiCIQm16x2dT4hJgH5bMSLAxexFZihR7at0B0gOlLI9JFol6r2hTx9sqZMC8sft3kCjHdwyXtf3tuT0lcZXnBNzeUoQZamwXFFVInwnOzyXI9hikfZJxG7c.4XMvZ4kRwooUWytXPNnDcLHNYOein6wp7d8wEnmDuNQ&dib_tag=se&keywords=Overlanding%2Bkit&qid=1761793084&sprefix=overlanding%2Bkit%2Caps%2C143&sr=8-7&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7f38e292b9cb72eb4c14c5ab9a1f19ec&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/ALL-TOP-Recovery-Traction-Boards-Storage/dp/B0BJP19FRT?crid=3SFH35LU9RX4A&dib=eyJ2IjoiMSJ9.iyPLd407MnVPZ29jjAr8QqFMP6xXGGlpqzIYX6Vn24mYUAtM-YdpLtCS4eIASy2DQsb1wN_mMjW0S2CGFUAjTrBCE7fHdt3vIX4rZkR5vmYXJhxjiZw5V7O0I3plRvsZKOJo6nvwp6e0-yNfGOcIq79UZi3aV2bpJC0miMId1MkBunFgxVTHUiCIQm16x2dT4hJgH5bMSLAxexFZihR7at0B0gOlLI9JFol6r2hTx9sqZMC8sft3kCjHdwyXtf3tuT0lcZXnBNzeUoQZamwXFFVInwnOzyXI9hikfZJxG7c.4XMvZ4kRwooUWytXPNnDcLHNYOein6wp7d8wEnmDuNQ&dib_tag=se&keywords=Overlanding%2Bkit&qid=1761793084&sprefix=overlanding%2Bkit%2Caps%2C143&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=5ab54f8edd6f881afae519aa57fefe29&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bushcraft",
+    "title": "Bushcraft",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Bushcraft-Boxed-Set-Advanced-Gathering/dp/1507206690?crid=37RO2DMSBUVWZ&dib=eyJ2IjoiMSJ9.UBDWzZw9asN6O6rqr1-cuUnt4czCI3Ur80mLkziS9eOpx72S_gII_4kyXFB6UrTcCbaR0kGhJU-zm9W-xwwDNPjnEk_zJjM5Kj1_VOPwZdka33liQYZnlNcwJwohfATSZRzTQG1xlYtg3fD1OnK399JiaGXhzTQ8kLFYfWHC0oV96rywHdycQEpngp_j2Bm4h1c7eESxAR8t-IimTjyoO6zJmR4bRm3y5rrksZVwexZ1ErmsQgsQewjh5RNoK_COsq-pqKTbTwvvnJRJQWsssZa8dZNjyg7WcqYWD6Nj_nM.I9SJ-IBkukKMCC72ZajG6M8Wi32eYbTOb3nFcE9qGY0&dib_tag=se&keywords=Bushcraft+kit&qid=1761793115&sprefix=bushcraft+kit%2Caps%2C147&sr=8-6&linkCode=ll1&tag=newhobbydaily-20&linkId=bf8c3ba8e93cc3647143aa809d72dd23&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/CAMPNDOOR-Pocket-Chainsaw-36-Inch/dp/B09RHPF4K4?content-id=amzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780%3Aamzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780&crid=37RO2DMSBUVWZ&cv_ct_cx=Bushcraft%2Bkit&keywords=Bushcraft%2Bkit&pd_rd_i=B09RHPF4K4&pd_rd_r=c13c9b0e-f065-4ee9-9885-5c7e10d404ae&pd_rd_w=B1Srn&pd_rd_wg=EBozG&pf_rd_p=d5a4c576-1444-4de3-bd17-3c25a21a3780&pf_rd_r=980F4QS2TY29NSQYT3A4&qid=1761793115&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=bushcraft%2Bkit%2Caps%2C147&sr=1-3-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=5b2f107b9331177bdbc09a5e6cb643b2&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/KSEIBI-Camping-Splitting-Hatchet-Chopping/dp/B088FHZ8BG?crid=37RO2DMSBUVWZ&dib=eyJ2IjoiMSJ9.UBDWzZw9asN6O6rqr1-cuUnt4czCI3Ur80mLkziS9eOpx72S_gII_4kyXFB6UrTcCbaR0kGhJU-zm9W-xwwDNPjnEk_zJjM5Kj1_VOPwZdka33liQYZnlNcwJwohfATSZRzTQG1xlYtg3fD1OnK399JiaGXhzTQ8kLFYfWHC0oV96rywHdycQEpngp_j2Bm4h1c7eESxAR8t-IimTjyoO6zJmR4bRm3y5rrksZVwexZ1ErmsQgsQewjh5RNoK_COsq-pqKTbTwvvnJRJQWsssZa8dZNjyg7WcqYWD6Nj_nM.I9SJ-IBkukKMCC72ZajG6M8Wi32eYbTOb3nFcE9qGY0&dib_tag=se&keywords=Bushcraft%2Bkit&qid=1761793115&sprefix=bushcraft%2Bkit%2Caps%2C147&sr=8-14-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=4d3d54d5fc03660f50f5b4d432a4fd59&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Kosibate-Bushcraft-Backpacking-Survival-Settlers/dp/B09WXQMHFL?crid=37RO2DMSBUVWZ&dib=eyJ2IjoiMSJ9.UBDWzZw9asN6O6rqr1-cuUnt4czCI3Ur80mLkziS9eOpx72S_gII_4kyXFB6UrTcCbaR0kGhJU-zm9W-xwwDNPjnEk_zJjM5Kj1_VOPwZdka33liQYZnlNcwJwohfATSZRzTQG1xlYtg3fD1OnK399JiaGXhzTQ8kLFYfWHC0oV96rywHdycQEpngp_j2Bm4h1c7eESxAR8t-IimTjyoO6zJmR4bRm3y5rrksZVwexZ1ErmsQgsQewjh5RNoK_COsq-pqKTbTwvvnJRJQWsssZa8dZNjyg7WcqYWD6Nj_nM.I9SJ-IBkukKMCC72ZajG6M8Wi32eYbTOb3nFcE9qGY0&dib_tag=se&keywords=Bushcraft%2Bkit&qid=1761793115&sprefix=bushcraft%2Bkit%2Caps%2C147&sr=8-35&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c886291630848fda1ee8e456a98fc226&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "primitive-skills",
+    "title": "Primitive skills",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Proforce-Equipment-Primitive-Skills-Multicolor/dp/1602391483?crid=1E3YK70VM7YBP&dib=eyJ2IjoiMSJ9.7DcBFEBcHZBAXet7It-x_RqUpgQd_nHKsQHVkW8256GqYGDbm-9NvHuYScUU-vn2TNvuX8QUqHmplw-dcrNYHUBH7rhKXsXgHrVugs15CNdWX1H3Mi2L1T8uEkXqtW7R0nL5_73GHmj_6q0Avfg6c1gWXyvT1Xpq41CEk8EIJCsXgS-1Nfz9Rf0rgsnt_3rtURcjOfNmfMwGlakfe2VnZy13alsqI8Kef8C4UaXi3RzHe8eKkPWZZaktfOyhC334dD-T5v70MCjohN54fBFpSr7d-L0sD2VgIulZdhgY1a0.jHPZx7G61E66joh9P2qRqmxeGYYHLZSYI6CQBBJBynM&dib_tag=se&keywords=Primitive+skills+kit&qid=1761793175&sprefix=primitive+skills+kit%2Caps%2C121&sr=8-7&linkCode=ll1&tag=newhobbydaily-20&linkId=fffb4d8bc593786dcf6964f3b3f1245b&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "firecraft",
+    "title": "Firecraft",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Fiber-Starter-Resistant-Survival-Waterproof/dp/B085PZF4R7?crid=3ACTL8WL7WP4J&dib=eyJ2IjoiMSJ9.wDs1ZEp-7U56aVaLOxwOkMiOBSOZcxWtqrzQ7FRvjQvA_lGD8hklZvCfizzcNi81jfDVafZ3ZMCWdgxUVSQ4a0ivIluNaCfGySsWekyiGwrAG2-w2jAd_MjnAzvMqyIDTJB64uU9qcmTOSoRMPNasYlQPkn3BGfR3eou-uefL1T8wg6uC7XokYZN4ynsztZC.FHC1GI9s2kguImh2UJaJmKLvTQP8bHB3LB7wz11NLHY&dib_tag=se&keywords=Firecraft%2Bkit&qid=1761793192&sprefix=firecraft%2Bkit%2Caps%2C132&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=99f47d0b4aa9755441f7b34e193d0fc5&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Coopers-Bay-Outdoors-FireRope-Tinder/dp/B09PGQW5F6?crid=3ACTL8WL7WP4J&dib=eyJ2IjoiMSJ9.wDs1ZEp-7U56aVaLOxwOkMiOBSOZcxWtqrzQ7FRvjQvA_lGD8hklZvCfizzcNi81jfDVafZ3ZMCWdgxUVSQ4a0ivIluNaCfGySsWekyiGwrAG2-w2jAd_MjnAzvMqyIDTJB64uU9qcmTOSoRMPNasYlQPkn3BGfR3eou-uefL1T8wg6uC7XokYZN4ynsztZC.FHC1GI9s2kguImh2UJaJmKLvTQP8bHB3LB7wz11NLHY&dib_tag=se&keywords=Firecraft%2Bkit&qid=1761793192&sprefix=firecraft%2Bkit%2Caps%2C132&sr=8-11&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a28d9ac3576ab56fc245848293eb092e&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/WEYLAND-Fire-Starter-Kit-Waterproof/dp/B08T3VWZ9S?crid=3ACTL8WL7WP4J&dib=eyJ2IjoiMSJ9.wDs1ZEp-7U56aVaLOxwOkMiOBSOZcxWtqrzQ7FRvjQvA_lGD8hklZvCfizzcNi81jfDVafZ3ZMCWdgxUVSQ4a0ivIluNaCfGySsWekyiGwrAG2-w2jAd_MjnAzvMqyIDTJB64uU9qcmTOSoRMPNasYlQPkn3BGfR3eou-uefL1T8wg6uC7XokYZN4ynsztZC.FHC1GI9s2kguImh2UJaJmKLvTQP8bHB3LB7wz11NLHY&dib_tag=se&keywords=Firecraft+kit&qid=1761793192&sprefix=firecraft+kit%2Caps%2C132&sr=8-6&linkCode=ll1&tag=newhobbydaily-20&linkId=6dc3ede3284871b51d19cd9cd1700211&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shelter-building",
+    "title": "Shelter building",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Bushcraft-Boxed-Set-Advanced-Gathering/dp/1507206690?crid=37RO2DMSBUVWZ&dib=eyJ2IjoiMSJ9.UBDWzZw9asN6O6rqr1-cuUnt4czCI3Ur80mLkziS9eOpx72S_gII_4kyXFB6UrTcCbaR0kGhJU-zm9W-xwwDNPjnEk_zJjM5Kj1_VOPwZdka33liQYZnlNcwJwohfATSZRzTQG1xlYtg3fD1OnK399JiaGXhzTQ8kLFYfWHC0oV96rywHdycQEpngp_j2Bm4h1c7eESxAR8t-IimTjyoO6zJmR4bRm3y5rrksZVwexZ1ErmsQgsQewjh5RNoK_COsq-pqKTbTwvvnJRJQWsssZa8dZNjyg7WcqYWD6Nj_nM.I9SJ-IBkukKMCC72ZajG6M8Wi32eYbTOb3nFcE9qGY0&dib_tag=se&keywords=Bushcraft+kit&qid=1761793115&sprefix=bushcraft+kit%2Caps%2C147&sr=8-6&linkCode=ll1&tag=newhobbydaily-20&linkId=bf8c3ba8e93cc3647143aa809d72dd23&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/CAMPNDOOR-Pocket-Chainsaw-36-Inch/dp/B09RHPF4K4?content-id=amzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780%3Aamzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780&crid=37RO2DMSBUVWZ&cv_ct_cx=Bushcraft%2Bkit&keywords=Bushcraft%2Bkit&pd_rd_i=B09RHPF4K4&pd_rd_r=c13c9b0e-f065-4ee9-9885-5c7e10d404ae&pd_rd_w=B1Srn&pd_rd_wg=EBozG&pf_rd_p=d5a4c576-1444-4de3-bd17-3c25a21a3780&pf_rd_r=980F4QS2TY29NSQYT3A4&qid=1761793115&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=bushcraft%2Bkit%2Caps%2C147&sr=1-3-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=5b2f107b9331177bdbc09a5e6cb643b2&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/KSEIBI-Camping-Splitting-Hatchet-Chopping/dp/B088FHZ8BG?crid=37RO2DMSBUVWZ&dib=eyJ2IjoiMSJ9.UBDWzZw9asN6O6rqr1-cuUnt4czCI3Ur80mLkziS9eOpx72S_gII_4kyXFB6UrTcCbaR0kGhJU-zm9W-xwwDNPjnEk_zJjM5Kj1_VOPwZdka33liQYZnlNcwJwohfATSZRzTQG1xlYtg3fD1OnK399JiaGXhzTQ8kLFYfWHC0oV96rywHdycQEpngp_j2Bm4h1c7eESxAR8t-IimTjyoO6zJmR4bRm3y5rrksZVwexZ1ErmsQgsQewjh5RNoK_COsq-pqKTbTwvvnJRJQWsssZa8dZNjyg7WcqYWD6Nj_nM.I9SJ-IBkukKMCC72ZajG6M8Wi32eYbTOb3nFcE9qGY0&dib_tag=se&keywords=Bushcraft%2Bkit&qid=1761793115&sprefix=bushcraft%2Bkit%2Caps%2C147&sr=8-14-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=4d3d54d5fc03660f50f5b4d432a4fd59&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Kosibate-Bushcraft-Backpacking-Survival-Settlers/dp/B09WXQMHFL?crid=37RO2DMSBUVWZ&dib=eyJ2IjoiMSJ9.UBDWzZw9asN6O6rqr1-cuUnt4czCI3Ur80mLkziS9eOpx72S_gII_4kyXFB6UrTcCbaR0kGhJU-zm9W-xwwDNPjnEk_zJjM5Kj1_VOPwZdka33liQYZnlNcwJwohfATSZRzTQG1xlYtg3fD1OnK399JiaGXhzTQ8kLFYfWHC0oV96rywHdycQEpngp_j2Bm4h1c7eESxAR8t-IimTjyoO6zJmR4bRm3y5rrksZVwexZ1ErmsQgsQewjh5RNoK_COsq-pqKTbTwvvnJRJQWsssZa8dZNjyg7WcqYWD6Nj_nM.I9SJ-IBkukKMCC72ZajG6M8Wi32eYbTOb3nFcE9qGY0&dib_tag=se&keywords=Bushcraft%2Bkit&qid=1761793115&sprefix=bushcraft%2Bkit%2Caps%2C147&sr=8-35&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c886291630848fda1ee8e456a98fc226&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map-reading",
+    "title": "Map reading",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Map-Reading-Land-Navigation-3-25-26/dp/1460970837?crid=3OFPP5F1PXUHT&dib=eyJ2IjoiMSJ9._s5HyS-WHm1O0JOnV_k31AtIVJrdis2sQLe8_Qe78acH_GBDyaYxqGe1uEAA9mQC5EGi3Zz54bRI80ctDLvXUZKJqd-ar1BL18-XDuoJq-ErvXkLFTW63QobxMA5-BYAZcdmK5xuUdrgEA0NVMAqkJv9XZf7KoLk1Q_v_t7TGB1XDt9Uo2f1AkvXeYHDYb_NkJ9ujxsE_1jy1ByOopJOw_D1_sJvSty7RkHY0_lEkeU.jpDMltpc_bMOXfjUEPrsFOgMSUKL1t5ArzK8LGQIooE&dib_tag=se&keywords=Map+reading+kit&qid=1761793289&sprefix=map+reading+kit%2Caps%2C135&sr=8-4&linkCode=ll1&tag=newhobbydaily-20&linkId=1c310133f8e23e59f96840ac34813498&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compass-navigation",
+    "title": "Compass navigation",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/BIJIA-Orienteering-Adjustable-Declination-Mountaineering/dp/B08JPCPDTD?crid=2DTWRQJP6YN0L&dib=eyJ2IjoiMSJ9.bbEEhXianK7bF2mMLWkghYKWGVohU_mKCaFt7R7k9WOV6g3SG8j1t-WyN1CO8jvvaf3xAYCAlSOP8PKywKN0oX9RGBUl5kGLoI5QcW40mHBAEUGOMY6Jge2VI-2YvbMcV9V8WFWcG3gDpKvamTo60POFUbfCnuJ5HINYtjFgR17Tq-oZioSNdV-gFGAIbiMYWS8F6__8N8wJ9tKv-zontEY7l52lC07X8BY4FTn-aG-GScCAupASqSjOcHKihC8djo0AGERYQJbyOWfnEmFRCVh7jhQk3XYVeceBdzrBXWU.V2-6nZbalnTLEnvVNa2w1wfoAC9dlc4Q8dJ189_oGlY&dib_tag=se&keywords=Orienteering&qid=1761792573&s=sporting-goods&sprefix=orienteering%2Csporting%2C114&sr=1-2&linkCode=ll1&tag=newhobbydaily-20&linkId=e4ce3b2cfa6a447af7ebec59e72286c0&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/EVERLIT-Emergency-Survival-Compatible-Tactical/dp/B07BMPMPHJ?crid=2DTWRQJP6YN0L&dib=eyJ2IjoiMSJ9.bbEEhXianK7bF2mMLWkghYKWGVohU_mKCaFt7R7k9WOV6g3SG8j1t-WyN1CO8jvvaf3xAYCAlSOP8PKywKN0oX9RGBUl5kGLoI5QcW40mHBAEUGOMY6Jge2VI-2YvbMcV9V8WFWcG3gDpKvamTo60POFUbfCnuJ5HINYtjFgR17Tq-oZioSNdV-gFGAIbiMYWS8F6__8N8wJ9tKv-zontEY7l52lC07X8BY4FTn-aG-GScCAupASqSjOcHKihC8djo0AGERYQJbyOWfnEmFRCVh7jhQk3XYVeceBdzrBXWU.V2-6nZbalnTLEnvVNa2w1wfoAC9dlc4Q8dJ189_oGlY&dib_tag=se&keywords=Orienteering&qid=1761792573&s=sporting-goods&sprefix=orienteering%2Csporting%2C114&sr=1-30-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9idGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a3c957e8334676a199aa35f68ef6d98e&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nature-journaling",
+    "title": "Nature journaling",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Vintage-Journal-Leather-shadows-Distressed/dp/B09D98HKXQ?crid=172H4WJE4YA9D&dib=eyJ2IjoiMSJ9.Z8DsMLLrpSk3yQvaxxy3ZrLhHhZXrltELTyYwhyfwLPdTniVRaxwzrS1AthCmLxHdBZz12qGeUxTL5w5AFrtnbp2yRbw2cfH9w0rhGvB-Ng3hXvOujPIKH1ydetLvEHH5ckPIQGvS0xRiLw1667-Rw6FrRVm1GQgSFDJCILa9HiqQ0HCVJQ9ITWrPwMq5MSHnqu1F3B9Gg6WIYvpimajC6lAPzcGy1CQ2fFdFe3e3Ign9Dz0LEPoZkp0hl_i8rv0wRFJBwcaVRVW7_KKDSz_kctOSgsPv22ZVCpXWl9hFQQ.JwSKrmSHMISnYmAMzR0W1mBCjXOmVWW4gM7s_L9IK-E&dib_tag=se&keywords=Nature%2Bjournaling%2Bkit&qid=1761793321&sprefix=nature%2Bjournaling%2Bkit%2Caps%2C134&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=ab0393a1dc10d309b8da86d4b440e7b3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nature-photography",
+    "title": "Nature photography",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/GardePro-Bluetooth-Activated-Waterproof-Wildlife/dp/B08VRDFSNL?crid=CLA7D5UB8D5J&dib=eyJ2IjoiMSJ9.OFIkjMskfKYrwtKj8L9KLzfBU4w0R2jKvNtLZM-n4VGlkEn9RhtM-O9_zTy0l9viYWfM1kBsAXUI_SoKZk66x0uFu4b3r5Y5dWuGF3v4ky69J_F-rkwlxMMP3cq8c1ysvLaBQeHCP-mFajPEXjeL0TLcxabAk2bTLl-mTDbYZUtYgdEEfwHpDvoRZhMLc-WRXl09zZmEX6PpJqe54FSEJveVLMxeeQUhYoGeUaAPkUmj-JEyEijuw9PzYF4i5I9nyKc_3BfPBX8TVjRztwMelJnvznKXqFVvvBbOEUiPboY.zTecHKJTosVRUHgztgdhaJM1ojsuDawjoxjHQT878Ys&dib_tag=se&keywords=nature+camera&qid=1761793347&sprefix=nature+camera%2Caps%2C154&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=5d472dbe2daf5626739f4e45c4dda136&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Digital-Cameras-Photography-Autofocus-Profession/dp/B0FLJKLN7Q?crid=1GAG7H9K1VPZT&dib=eyJ2IjoiMSJ9.AK8HsYyvYuiOcAI28Omgl0sI8eHEdI5wtxt_pCI4TTQ3r4Z5BzmL-zqr6WknqoDFjao7e_Hn6btiL2yCTDHLNKwoFoiR12seUI0bQzgKeRmRPXLl6Dvoz5vulKxk1iaSxsPzS_DPp-_8copnexizD05WI3twcB7ZTTOS92qri9-pC4Wnr5s00HzUgSumZFXrZUvCQFZw_pUVr0BhUnmW3MPesILc7JYWl2i9m_CYiFo.OxPSxf1Ltv6WsN5HPHeJ3gry49pLsf56OhIQB2Ytr3k&dib_tag=se&keywords=camera&qid=1761793413&refinements=p_36%3A-23500&rnid=386442011&sprefix=camera%2Caps%2C168&sr=8-10&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0f2a7da3bae18043dcd421ac092b060d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Canon-Full-frame-Interchangeable-lightweight-3380C132/dp/B086TTTZR5?crid=2F2EOP7JFM161&dib=eyJ2IjoiMSJ9.iPh1EGgz9rx01reh6cjUz_QXKkjqUQ-P0TTbXpvJXF2T_YH6gCjDz98nA0CrpFstWPd8tB4rf3bluB--dj9s7nCH7D33smLKn4BKAhrlHuv495y2793JEo5aRT3iaOT8Pc57oP338sPqK3LNO2M63G4Tf7NrLaSjZCM4kuyxRd9GwUKpMpbFFl90Wf49IM-fVdZdQszCbppfR-DgqQHCVYF9ez9wkEsV9uK3Ax0nU50.09PIBgqfeUUVA5ZUvP3xDLv7xA2ip50x6nJTF-N9ZtE&dib_tag=se&keywords=long%2Bexposure%2Bcamera&qid=1761793007&sprefix=long%2Bexpos%2Caps%2C146&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0b8660dd8c970961675876cea8aaa5a4&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Sony-Full-frame-Mirrorless-Interchangeable-28-70mm/dp/B09JZRWRJN?crid=1GAG7H9K1VPZT&dib=eyJ2IjoiMSJ9.wTk7mAXsHBgJ790PKHuwnMTvJ65_o8vx8ZQeLT6S6cYxZlazIT8ncubgW2MED5h3eMkpUtE2Qnc0stJikQp-wMvLPiebjKbcHAlSCjsY3Q5Z8rdEmUkFBd7SUI6Dm73Uxlti7petC2uw85dJMe8-wUZ0Dln3jf5LfbDsNfMp1w3rvl49h7CJTXy63-nXw7TY6uEZ32valMvxfwX4kAvZ3Dhr_-Lsd334melW8CdJAdo.kdaLaiEa55U0iRNYiOp1TMUoV5TkG6eI2h9FlHdSyeU&dib_tag=se&keywords=camera&qid=1761793373&sprefix=camera%2Caps%2C168&sr=8-9&ufe=app_do%3Aamzn1.fos.5998aa40-ec6f-4947-a68f-cd087fee0848&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9acbcf54bad9f45ce5d15e26456354b3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "landscape-photography",
+    "title": "Landscape photography",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Digital-Cameras-Photography-Autofocus-Profession/dp/B0FLJKLN7Q?crid=1GAG7H9K1VPZT&dib=eyJ2IjoiMSJ9.AK8HsYyvYuiOcAI28Omgl0sI8eHEdI5wtxt_pCI4TTQ3r4Z5BzmL-zqr6WknqoDFjao7e_Hn6btiL2yCTDHLNKwoFoiR12seUI0bQzgKeRmRPXLl6Dvoz5vulKxk1iaSxsPzS_DPp-_8copnexizD05WI3twcB7ZTTOS92qri9-pC4Wnr5s00HzUgSumZFXrZUvCQFZw_pUVr0BhUnmW3MPesILc7JYWl2i9m_CYiFo.OxPSxf1Ltv6WsN5HPHeJ3gry49pLsf56OhIQB2Ytr3k&dib_tag=se&keywords=camera&qid=1761793413&refinements=p_36%3A-23500&rnid=386442011&sprefix=camera%2Caps%2C168&sr=8-10&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0f2a7da3bae18043dcd421ac092b060d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Canon-Full-frame-Interchangeable-lightweight-3380C132/dp/B086TTTZR5?crid=2F2EOP7JFM161&dib=eyJ2IjoiMSJ9.iPh1EGgz9rx01reh6cjUz_QXKkjqUQ-P0TTbXpvJXF2T_YH6gCjDz98nA0CrpFstWPd8tB4rf3bluB--dj9s7nCH7D33smLKn4BKAhrlHuv495y2793JEo5aRT3iaOT8Pc57oP338sPqK3LNO2M63G4Tf7NrLaSjZCM4kuyxRd9GwUKpMpbFFl90Wf49IM-fVdZdQszCbppfR-DgqQHCVYF9ez9wkEsV9uK3Ax0nU50.09PIBgqfeUUVA5ZUvP3xDLv7xA2ip50x6nJTF-N9ZtE&dib_tag=se&keywords=long%2Bexposure%2Bcamera&qid=1761793007&sprefix=long%2Bexpos%2Caps%2C146&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0b8660dd8c970961675876cea8aaa5a4&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Sony-Full-frame-Mirrorless-Interchangeable-28-70mm/dp/B09JZRWRJN?crid=1GAG7H9K1VPZT&dib=eyJ2IjoiMSJ9.wTk7mAXsHBgJ790PKHuwnMTvJ65_o8vx8ZQeLT6S6cYxZlazIT8ncubgW2MED5h3eMkpUtE2Qnc0stJikQp-wMvLPiebjKbcHAlSCjsY3Q5Z8rdEmUkFBd7SUI6Dm73Uxlti7petC2uw85dJMe8-wUZ0Dln3jf5LfbDsNfMp1w3rvl49h7CJTXy63-nXw7TY6uEZ32valMvxfwX4kAvZ3Dhr_-Lsd334melW8CdJAdo.kdaLaiEa55U0iRNYiOp1TMUoV5TkG6eI2h9FlHdSyeU&dib_tag=se&keywords=camera&qid=1761793373&sprefix=camera%2Caps%2C168&sr=8-9&ufe=app_do%3Aamzn1.fos.5998aa40-ec6f-4947-a68f-cd087fee0848&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9acbcf54bad9f45ce5d15e26456354b3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astrophotography",
+    "title": "Astrophotography",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Gskyer-Telescope-AZ-Astronomical-Refracting/dp/B081RJ8DW1?crid=2KHM95Q6KBBO&dib=eyJ2IjoiMSJ9.RTJS8UzFGC-TOBJpHY9KTQYs1dWuHStU-1mfKJZe-De8HgDbj8ioUlvxR81hORiOegZtzgctS5Y_ZWtYrIQ6X7zLyHrqWocAc1jismH7yjftw8usB7y8Li3B90BZziedADICwHPsTPitTf_PMjuxBopR57-mTN1SMkRFnVAUPr_AqJk-yEcT8lwfWZ1I1ed37qZYSvWscH9KTJdYcd_VuHAUJVN3FYuiEiCc4JjcxlA.fzrSlVd-2CrokvmBQxFzD6-lFUzSLZF1ucMiY999Fr0&dib_tag=se&keywords=Stargazing%2Bkit&qid=1761792888&sprefix=stargazing%2Bki%2Caps%2C139&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=ac338cfb66caf1f56116ae652b26d4d8&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/National-Geographic-Stargazers-Atlas-Ultimate/dp/1426222203?crid=2KHM95Q6KBBO&dib=eyJ2IjoiMSJ9.RTJS8UzFGC-TOBJpHY9KTQYs1dWuHStU-1mfKJZe-De8HgDbj8ioUlvxR81hORiOegZtzgctS5Y_ZWtYrIQ6X7zLyHrqWocAc1jismH7yjftw8usB7y8Li3B90BZziedADICwHPsTPitTf_PMjuxBopR57-mTN1SMkRFnVAUPr_AqJk-yEcT8lwfWZ1I1ed37qZYSvWscH9KTJdYcd_VuHAUJVN3FYuiEiCc4JjcxlA.fzrSlVd-2CrokvmBQxFzD6-lFUzSLZF1ucMiY999Fr0&dib_tag=se&keywords=Stargazing+kit&qid=1761792888&sprefix=stargazing+ki%2Caps%2C139&sr=8-3&linkCode=ll1&tag=newhobbydaily-20&linkId=5c047bb3ff332fc27ef97a9e6f1b8c2f&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Wireless-Telescope-Universal-Astrophotography-Enthusiast/dp/B0FR47Y5SY?crid=2UKAC9PMS8W1J&dib=eyJ2IjoiMSJ9.C0ERty06P53D9Ft8H2SiY5lq76SXvRfWnIOr5aLvHXj_uuQd1dZ2O0yYwaGz43OqMEd2aVwGdj7HTp_XSHztRhVfNOCZpXuDBTRiAvHgiYGhMawlQmofgQ-6ZGtVFY4BXZl6ww-s4ej33Fx-C5q20gDxst8oCvbZhmlCfbjJh7jN9TATiXnNHOh_CluMSxauGEOmkIUYDxmWOIKup3l2LHgER8SwkIlSfHKceAo6E1U.KXbayu94FOHPJCKvxOlIe_eL7w08kPQpYbG8jBJRYwo&dib_tag=se&keywords=Astrophotography%2Bcamera&qid=1761793441&sprefix=astrophotography%2Bcamera%2Caps%2C140&sr=8-10&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=833e3ef85f3d52ee47c4c73633278091&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/DWARFLAB-Dwarf-Smart-Telescope-Auto-Tracking/dp/B0FHP6K4BK?crid=2UKAC9PMS8W1J&dib=eyJ2IjoiMSJ9.C0ERty06P53D9Ft8H2SiY5lq76SXvRfWnIOr5aLvHXj_uuQd1dZ2O0yYwaGz43OqMEd2aVwGdj7HTp_XSHztRhVfNOCZpXuDBTRiAvHgiYGhMawlQmofgQ-6ZGtVFY4BXZl6ww-s4ej33Fx-C5q20gDxst8oCvbZhmlCfbjJh7jN9TATiXnNHOh_CluMSxauGEOmkIUYDxmWOIKup3l2LHgER8SwkIlSfHKceAo6E1U.KXbayu94FOHPJCKvxOlIe_eL7w08kPQpYbG8jBJRYwo&dib_tag=se&keywords=Astrophotography+camera&qid=1761793441&sprefix=astrophotography+camera%2Caps%2C140&sr=8-3&linkCode=ll1&tag=newhobbydaily-20&linkId=0408385d8f52f0ca0675f717b708a446&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macro-photography",
+    "title": "Macro photography",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/FLATIC-Digital-Photography-Zoom-Autofoucs/dp/B0FB8L24NY?crid=3S9I7HVO199E5&dib=eyJ2IjoiMSJ9.meL_uk0zkxA-0wKkudMIV9wbvRwFIFPPOSAPqOf2mizuomPPEtQN_GadhUAsVxsVDac6l8ar6fMWnB8XyrQYL5d05Jj8JyoJQ0kvIQgLLvkijd6zpiX4Dlvx9HF8C-LDhBalEnnAs4EwtJOOTgZbsWpYZNfnFIaaLours9GI7lrlGSokMmzAYCtU8KOvaKsl6-6s4DyJTQDz78nirOp7lez0qHdrxp6Naq2MK_Ed-PU.QPICvFeBh7i2WySChAJhir0ji4cO12Ozad2HcXorbGE&dib_tag=se&keywords=Macro%2Bphotography%2Bcamera&qid=1761793492&sprefix=macro%2Bphotography%2Bcamera%2Caps%2C137&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0935ff5109a6ed466a10ecd45b8be1f4&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Panasonic-Compact-20-1200mm-Recording-Stabilizer/dp/B0D8239188?crid=3S9I7HVO199E5&dib=eyJ2IjoiMSJ9.meL_uk0zkxA-0wKkudMIV9wbvRwFIFPPOSAPqOf2mizuomPPEtQN_GadhUAsVxsVDac6l8ar6fMWnB8XyrQYL5d05Jj8JyoJQ0kvIQgLLvkijd6zpiX4Dlvx9HF8C-LDhBalEnnAs4EwtJOOTgZbsWpYZNfnFIaaLours9GI7lrlGSokMmzAYCtU8KOvaKsl6-6s4DyJTQDz78nirOp7lez0qHdrxp6Naq2MK_Ed-PU.QPICvFeBh7i2WySChAJhir0ji4cO12Ozad2HcXorbGE&dib_tag=se&keywords=Macro%2Bphotography%2Bcamera&qid=1761793492&sprefix=macro%2Bphotography%2Bcamera%2Caps%2C137&sr=8-6&ufe=app_do%3Aamzn1.fos.5998aa40-ec6f-4947-a68f-cd087fee0848&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=344670ad8bdd995fc8e2d6e669ba6b18&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Canon-Mirrorless-18-45mm-75-300mm-Autofocus/dp/B0FP496DLW?crid=3S9I7HVO199E5&dib=eyJ2IjoiMSJ9.meL_uk0zkxA-0wKkudMIV9wbvRwFIFPPOSAPqOf2mizuomPPEtQN_GadhUAsVxsVDac6l8ar6fMWnB8XyrQYL5d05Jj8JyoJQ0kvIQgLLvkijd6zpiX4Dlvx9HF8C-LDhBalEnnAs4EwtJOOTgZbsWpYZNfnFIaaLours9GI7lrlGSokMmzAYCtU8KOvaKsl6-6s4DyJTQDz78nirOp7lez0qHdrxp6Naq2MK_Ed-PU.QPICvFeBh7i2WySChAJhir0ji4cO12Ozad2HcXorbGE&dib_tag=se&keywords=Macro%2Bphotography%2Bcamera&qid=1761793492&sprefix=macro%2Bphotography%2Bcamera%2Caps%2C137&sr=8-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7ebdf53d7034334c6c8f2f40422a20bc&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildlife-photography",
+    "title": "Wildlife photography",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/GardePro-Bluetooth-Activated-Waterproof-Wildlife/dp/B08VRDFSNL?crid=CLA7D5UB8D5J&dib=eyJ2IjoiMSJ9.OFIkjMskfKYrwtKj8L9KLzfBU4w0R2jKvNtLZM-n4VGlkEn9RhtM-O9_zTy0l9viYWfM1kBsAXUI_SoKZk66x0uFu4b3r5Y5dWuGF3v4ky69J_F-rkwlxMMP3cq8c1ysvLaBQeHCP-mFajPEXjeL0TLcxabAk2bTLl-mTDbYZUtYgdEEfwHpDvoRZhMLc-WRXl09zZmEX6PpJqe54FSEJveVLMxeeQUhYoGeUaAPkUmj-JEyEijuw9PzYF4i5I9nyKc_3BfPBX8TVjRztwMelJnvznKXqFVvvBbOEUiPboY.zTecHKJTosVRUHgztgdhaJM1ojsuDawjoxjHQT878Ys&dib_tag=se&keywords=nature+camera&qid=1761793347&sprefix=nature+camera%2Caps%2C154&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=5d472dbe2daf5626739f4e45c4dda136&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Digital-Cameras-Photography-Autofocus-Profession/dp/B0FLJKLN7Q?crid=1GAG7H9K1VPZT&dib=eyJ2IjoiMSJ9.AK8HsYyvYuiOcAI28Omgl0sI8eHEdI5wtxt_pCI4TTQ3r4Z5BzmL-zqr6WknqoDFjao7e_Hn6btiL2yCTDHLNKwoFoiR12seUI0bQzgKeRmRPXLl6Dvoz5vulKxk1iaSxsPzS_DPp-_8copnexizD05WI3twcB7ZTTOS92qri9-pC4Wnr5s00HzUgSumZFXrZUvCQFZw_pUVr0BhUnmW3MPesILc7JYWl2i9m_CYiFo.OxPSxf1Ltv6WsN5HPHeJ3gry49pLsf56OhIQB2Ytr3k&dib_tag=se&keywords=camera&qid=1761793413&refinements=p_36%3A-23500&rnid=386442011&sprefix=camera%2Caps%2C168&sr=8-10&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0f2a7da3bae18043dcd421ac092b060d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Canon-Full-frame-Interchangeable-lightweight-3380C132/dp/B086TTTZR5?crid=2F2EOP7JFM161&dib=eyJ2IjoiMSJ9.iPh1EGgz9rx01reh6cjUz_QXKkjqUQ-P0TTbXpvJXF2T_YH6gCjDz98nA0CrpFstWPd8tB4rf3bluB--dj9s7nCH7D33smLKn4BKAhrlHuv495y2793JEo5aRT3iaOT8Pc57oP338sPqK3LNO2M63G4Tf7NrLaSjZCM4kuyxRd9GwUKpMpbFFl90Wf49IM-fVdZdQszCbppfR-DgqQHCVYF9ez9wkEsV9uK3Ax0nU50.09PIBgqfeUUVA5ZUvP3xDLv7xA2ip50x6nJTF-N9ZtE&dib_tag=se&keywords=long%2Bexposure%2Bcamera&qid=1761793007&sprefix=long%2Bexpos%2Caps%2C146&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0b8660dd8c970961675876cea8aaa5a4&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Sony-Full-frame-Mirrorless-Interchangeable-28-70mm/dp/B09JZRWRJN?crid=1GAG7H9K1VPZT&dib=eyJ2IjoiMSJ9.wTk7mAXsHBgJ790PKHuwnMTvJ65_o8vx8ZQeLT6S6cYxZlazIT8ncubgW2MED5h3eMkpUtE2Qnc0stJikQp-wMvLPiebjKbcHAlSCjsY3Q5Z8rdEmUkFBd7SUI6Dm73Uxlti7petC2uw85dJMe8-wUZ0Dln3jf5LfbDsNfMp1w3rvl49h7CJTXy63-nXw7TY6uEZ32valMvxfwX4kAvZ3Dhr_-Lsd334melW8CdJAdo.kdaLaiEa55U0iRNYiOp1TMUoV5TkG6eI2h9FlHdSyeU&dib_tag=se&keywords=camera&qid=1761793373&sprefix=camera%2Caps%2C168&sr=8-9&ufe=app_do%3Aamzn1.fos.5998aa40-ec6f-4947-a68f-cd087fee0848&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9acbcf54bad9f45ce5d15e26456354b3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drone-photography",
+    "title": "Drone photography",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Brushless-Transmission-G9-Quadcopter-Under249g/dp/B0DJQDPTC1?content-id=amzn1.sym.a1bc2dac-8d07-44d1-9477-59bc11451909%3Aamzn1.sym.a1bc2dac-8d07-44d1-9477-59bc11451909&crid=3S4HI6SZ07OP1&cv_ct_cx=drone&keywords=drone&pd_rd_i=B0DJQDPTC1&pd_rd_r=81d81263-e585-4e61-bc61-9acf9002da1d&pd_rd_w=rI9Du&pd_rd_wg=wPxLz&pf_rd_p=a1bc2dac-8d07-44d1-9477-59bc11451909&pf_rd_r=N236DGW4ZFWD83ERYEBY&qid=1761793587&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=dji+drone%2Caps%2C153&sr=1-1-9428117c-b940-4daa-97e9-ad363ada7940-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=971582fcd15287a36fc274444e2f86ed&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/DJI-Stabilization-Transmission-Batteries-QuickShots/dp/B0F4WZ3Q2J?crid=1M2Y9PMRC76NJ&dib=eyJ2IjoiMSJ9.SQvP_0cmOuEqNeEpkCwHVohEVo4eYNY3-FJZBgdS0r3_cw73NYwZsSPo_3nTu7yTCD5up-WY_fw8BykXY1mygAYTdj5Elzor9WtADxUka5xLiinx0m6eNEesVBv3soOuNx2977dpnt9r2VU8XFAudaBRUTcxNmNP3dRr0_WcuvMP_CFGXiTNKBhkytvWrv3YzqEBDn4LR6Wtj8OXv48Oay_G0IfQmBevQ3WxCP7uqixamey84RJ8Wilw6ardgLVKemj4P3ABwjQEuvMcIZ4BpvUGD4BfTTru76VtP2ZByHo.toINElwoQV-WPlb0Ci_7fVZsiG2mIjTolgLDs4VSUO4&dib_tag=se&keywords=dji%2Bdrone&qid=1761793551&sprefix=dji%2Bdron%2Caps%2C170&sr=8-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=d06f45278433c3365fc33a952d6e923d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/DJI-Folding-Omnidirectional-Batteries-Accessories/dp/B0CJXG1D8Y?crid=1M2Y9PMRC76NJ&dib=eyJ2IjoiMSJ9.SQvP_0cmOuEqNeEpkCwHVohEVo4eYNY3-FJZBgdS0r3_cw73NYwZsSPo_3nTu7yTCD5up-WY_fw8BykXY1mygAYTdj5Elzor9WtADxUka5xLiinx0m6eNEesVBv3soOuNx2977dpnt9r2VU8XFAudaBRUTcxNmNP3dRr0_WcuvMP_CFGXiTNKBhkytvWrv3YzqEBDn4LR6Wtj8OXv48Oay_G0IfQmBevQ3WxCP7uqixamey84RJ8Wilw6ardgLVKemj4P3ABwjQEuvMcIZ4BpvUGD4BfTTru76VtP2ZByHo.toINElwoQV-WPlb0Ci_7fVZsiG2mIjTolgLDs4VSUO4&dib_tag=se&keywords=dji%2Bdrone&qid=1761793551&sprefix=dji%2Bdron%2Caps%2C170&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=38a85febb80cb0b653c738d2f0233008&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kayaking",
+    "title": "Kayaking",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Intex-2-Person-Inflatable-Aluminum-Adjustable/dp/B00A7EXF4C?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-3&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=13d714b8ca8deafac7ea7b96c27d129c&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Argo-80X-Sit-Lightweight/dp/B0CV82PQ2W?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=272e06234a8d145f6efb948c85064008&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Sentinel-KayakSit-KayakLightweight-Kayak9-6/dp/B0845GXRT6?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-5&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=e6dee8be71dd718dbc906f1b76e9c4e9&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Argo-100X-EXO-Recreational/dp/B0DZF23Y9K?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-19&linkCode=ll1&tag=newhobbydaily-20&linkId=49bedfb6a1aeedaa6911ba415db99dcf&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Catch-Mode-Fishing-Kayak/dp/B0BS84889Q?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-15&linkCode=ll1&tag=newhobbydaily-20&linkId=8077c9f977f8c112523794a67c9245df&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "canoeing",
+    "title": "Canoeing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Intex-2-Person-Inflatable-Aluminum-Adjustable/dp/B00A7EXF4C?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-3&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=13d714b8ca8deafac7ea7b96c27d129c&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Argo-80X-Sit-Lightweight/dp/B0CV82PQ2W?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=272e06234a8d145f6efb948c85064008&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Sentinel-KayakSit-KayakLightweight-Kayak9-6/dp/B0845GXRT6?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-5&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=e6dee8be71dd718dbc906f1b76e9c4e9&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Argo-100X-EXO-Recreational/dp/B0DZF23Y9K?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-19&linkCode=ll1&tag=newhobbydaily-20&linkId=49bedfb6a1aeedaa6911ba415db99dcf&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Pelican-Catch-Mode-Fishing-Kayak/dp/B0BS84889Q?dib=eyJ2IjoiMSJ9.igDeSBftpQA74xCKv_UWuS8_IZWbfSeOo_UHt7QcRyvjgBlWviNfp8aehpIEnG9t7KSSsRUnAT3Mw_Su_Vk0yeJ8h0jI7D09SLd-ODqWwNdAinbkOfkW5Z6hEBaeUOpMXcbQLHiQs7QP3ftl3iHL5bfoz723RThi39N9n0Tu54xMbWxPJMCgqA-ZgaJ3MFzztDCUW3Qdw29hydVx8GXKqPpAopry2WmUNZJMuLngJzI.0WRsWnWtjqsqyplcgCTEpCu5u0sZbt7jC-FxmgUDS9g&dib_tag=se&keywords=Kayak&qid=1761793611&sr=8-15&linkCode=ll1&tag=newhobbydaily-20&linkId=8077c9f977f8c112523794a67c9245df&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stand-up-paddleboarding",
+    "title": "Stand-up paddleboarding",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Niphean-Inflatable-Stabiltrac-Accessories-Anti-Slip/dp/B0DMT133P2?crid=2UCMF7YZQBYTD&dib=eyJ2IjoiMSJ9.hxTyD5ZxOKtDersuB1qolimyPf6dikx8Xf6Eq_Bwbat65hwQapuHPWwGmwRtYQMRFxVfztZIasNf7H-htd8cxxWROZViSgdp6EPGcyyMYDC7Q4X3sVsE_IfHKRQ6vuVxH0pRLkqK4csSWqeMqXnPgrIdG_d481cikPQfL_0-heu8QkkvGbhdo2lEgrgoJVrMW5zUW0TkjyRSYhSBX7io5VnabA5OCotISvqDchGSgiE.CGEkkYIC2n4Fzzn35I7nTRZxrM6s69AaEPJgoh79KSM&dib_tag=se&keywords=SUP&qid=1761793709&sprefix=sup%2Caps%2C150&sr=8-2&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=60d0bf471279b8951790a57e2a890be3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/iTAOSTAR-Inflatable-Balance-Premium-Accessories/dp/B0D7H688L9?crid=2UCMF7YZQBYTD&dib=eyJ2IjoiMSJ9.hxTyD5ZxOKtDersuB1qolimyPf6dikx8Xf6Eq_Bwbat65hwQapuHPWwGmwRtYQMRFxVfztZIasNf7H-htd8cxxWROZViSgdp6EPGcyyMYDC7Q4X3sVsE_IfHKRQ6vuVxH0pRLkqK4csSWqeMqXnPgrIdG_d481cikPQfL_0-heu8QkkvGbhdo2lEgrgoJVrMW5zUW0TkjyRSYhSBX7io5VnabA5OCotISvqDchGSgiE.CGEkkYIC2n4Fzzn35I7nTRZxrM6s69AaEPJgoh79KSM&dib_tag=se&keywords=SUP&qid=1761793709&sprefix=sup%2Caps%2C150&sr=8-7-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=ad557226ab1e28e541a5d22ed90837db&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/ZLX-Inflatable-Non-Slip-Reinforced-Capacity/dp/B0F8H9N8H7?crid=23WOABTZLKO9N&dib=eyJ2IjoiMSJ9.JUuJESOh2Mw4E4nr0IcG5BupEjcOP5-W1ToY6UVwP6Ivll6hXrHeDKFhxYU8JfxQnlzicQepk92-zBCNrveoY_NwlX3FmBLFcIlP6znu1vQEgsWJN_QCc-_q8hdCddp2GcIZjXHC4sKXeJYlBFKIaa3hMqhvK4CZ8hf5l8EXYl09T0K7Payw-BGBV_u49q9OB7cjMwu4JYAg8x8bxJ7JAcbcyMZFZdo3cT5OjzhPMElxzHbRH9Vi79XKnsTIR5NwaGKZ4zCwQFMiQJpYsuxL9bmg-GB2B0DgjtXSnvKPMUI.3fZ2ZmZM3O2FXWwoR-0OquirF6r4eIO6MeyUJFPbCy4&dib_tag=se&keywords=Stand%2Bup%2Bpaddle%2Bboard&qid=1761793807&refinements=p_36%3A35000-&rnid=386589011&sprefix=stand%2Bup%2Bpaddle%2Bboard%2Caps%2C150&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=735013873b0dadd5947ad6da76d2674a&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Retrospec-Weekender-Inflatable-Paddle-Board/dp/B0F5LC4SQ8?crid=23WOABTZLKO9N&dib=eyJ2IjoiMSJ9.JUuJESOh2Mw4E4nr0IcG5BupEjcOP5-W1ToY6UVwP6Ivll6hXrHeDKFhxYU8JfxQnlzicQepk92-zBCNrveoY_NwlX3FmBLFcIlP6znu1vQEgsWJN_QCc-_q8hdCddp2GcIZjXHC4sKXeJYlBFKIaa3hMqhvK4CZ8hf5l8EXYl09T0K7Payw-BGBV_u49q9OB7cjMwu4JYAg8x8bxJ7JAcbcyMZFZdo3cT5OjzhPMElxzHbRH9Vi79XKnsTIR5NwaGKZ4zCwQFMiQJpYsuxL9bmg-GB2B0DgjtXSnvKPMUI.3fZ2ZmZM3O2FXWwoR-0OquirF6r4eIO6MeyUJFPbCy4&dib_tag=se&keywords=Stand+up+paddle+board&qid=1761793807&refinements=p_36%3A35000-&rnid=386589011&sprefix=stand+up+paddle+board%2Caps%2C150&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0dbf4a5731a30015435d1a191d4f8b5b&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whitewater-rafting",
+    "title": "Whitewater rafting",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/BRIS-1-2mm-Inflatable-White-FloatingTubes/dp/B079ZSZ5NX?crid=2TF9BG00WNIC5&dib=eyJ2IjoiMSJ9.245zJzgLvOGUk9mmlcnpKZU2N60A9MuvhZUaMJD572ZynVm3m54vPaV5D4fSIIjyYpMkItnsZhUGUVc82bf34HZLhVXrJFuySEoSnwk0HqxyKZgeVA6vDEICbqaRpVBardOaXqY2SgGOjP5U0hLWn52ZIFlONejJBtZj6ad2xtUWkKASjQ9j2zI4o-f9Igoz9euZ13c-M34mgN7p9PsRA39jf6e11S2mp6iORg8UxrWCit3ouxLk1Qi3GKDIbJ1Wed_lrWhYBzDookdwMtgLktGp3ZT_fwC0i6lHMkMkCM8.FWSBCd3Q3pOHOeqx7T6zi7t2UjxCblgj62Vi-yxlqMs&dib_tag=se&keywords=Whitewater+raft&qid=1761793837&sprefix=whitewater+raft%2Caps%2C131&sr=8-7&linkCode=ll1&tag=newhobbydaily-20&linkId=4c373e8c8dcace0e6f9c3b2b38718539&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "river-tubing",
+    "title": "River tubing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Intex-River-Lounge-Inflatable-Diameter/dp/B0736CYQGR?crid=V4MS8OEJC47&dib=eyJ2IjoiMSJ9.a4BCTy_AOvwM9fJvnlAjo1aO0mLHxoA2kaJQ-5rrUOHfevQcNJ7VNvRa7YlvOyM1jF70fVlbLOTMprXAnThCN0j1HmT3tLtj89ZHtTBc4pdhpt9S8uM3kkrX-a98OyPT4fdE4sFyauunUh4rvytSxxSj1m523xZy_cCkMLeOpfIxSou6dbiuqH4Wt-CI3lc3M7SEKVkZhN-qNwqjZetMTpuCuUrzYxuuiMx21RZwsZuo8_83VzYKJKrpuWg5_o7SY7t08aFD9OwDnOtk_AYHxj_uKBdqtlpiFLYzD-lABTA._WZEFcSQsP4P8fispI8WeK7lGv1Wn20SgQEUM_1j9p4&dib_tag=se&keywords=River%2Btubing%2Bkit&qid=1761793857&sprefix=river%2Btubing%2Bki%2Caps%2C139&sr=8-7&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=4d42a8467f6bc1bcc9da7d2a1a33d008&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/2-Person-Inflatable-Ergonomic-Backrest-Capacity/dp/B0F42TN2KG?crid=V4MS8OEJC47&dib=eyJ2IjoiMSJ9.a4BCTy_AOvwM9fJvnlAjo1aO0mLHxoA2kaJQ-5rrUOHfevQcNJ7VNvRa7YlvOyM1jF70fVlbLOTMprXAnThCN0j1HmT3tLtj89ZHtTBc4pdhpt9S8uM3kkrX-a98OyPT4fdE4sFyauunUh4rvytSxxSj1m523xZy_cCkMLeOpfIxSou6dbiuqH4Wt-CI3lc3M7SEKVkZhN-qNwqjZetMTpuCuUrzYxuuiMx21RZwsZuo8_83VzYKJKrpuWg5_o7SY7t08aFD9OwDnOtk_AYHxj_uKBdqtlpiFLYzD-lABTA._WZEFcSQsP4P8fispI8WeK7lGv1Wn20SgQEUM_1j9p4&dib_tag=se&keywords=River%2Btubing%2Bkit&qid=1761793857&sprefix=river%2Btubing%2Bki%2Caps%2C139&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=22977a141c82d578b2bb0c64b003c3a7&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sailing",
+    "title": "Sailing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Complete-Sailing-Manual-Steve-Sleight/dp/0744027497?crid=3JXR2Q4YFZ5Z4&dib=eyJ2IjoiMSJ9.Rh39Al0ulmrUuzf5bP362lD3ZQqCzNehLcbzls5uL9C_oB2I5o-sPqPBsoRXkRdC0eDjds_S_ZTGpJJg-rJNmlR9pejWBF1DeHhFLHIULkgezn7iw9t1hmkgcXXV9JPzWP0NW3jsaYDxg1b05cIbOKBBX4bsN6xD5iMTaPwi1Kucflr6zHQ6QWEP4eWtwPcdkXw-Q3dTWpJFL7voLljzC1boKN1Cjvo2ATEa6FH9ypI.Ya5AVPZtLGPMl8YVOPHWk5-sUaUMdjCKYmff8zs5lrk&dib_tag=se&keywords=Sailing&qid=1761793885&sprefix=sailing%2Caps%2C146&sr=8-3&linkCode=ll1&tag=newhobbydaily-20&linkId=79aa01d4e8b17aea12cd7b3b1eeca58f&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "windsurfing",
+    "title": "Windsurfing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Badfish-Bodysurfing-Handplane-Recycled-Plastic/dp/B0811K8336?crid=FR92R1JEMA7E&dib=eyJ2IjoiMSJ9.0KlgUTlBjCZXNTtzqgrQ123RCfjZ_9WnHz7HXIFYDJtMG_JfRS6VCxKHqwUMtXstGiSrvjdVMHPFvvb2bUY2Hc2meeRHAIscgDLhf6DwCxUn2L4dUwQU6GzJaqoLxzuhe09GonG1g4OO7AL1rAdPpqlJ_R1mO7kGYyFvl08Mw8D-n5KlTITB6VYJ1VLLwuxWxvopthZToJs5Z47BrE3_4FcurNG7wHBUM07DU9RJsgnQvU3vzfcN0fDlJ2oG-v1ELqdgv6cIvbXcv45SkWWFilT3dxR8adsKILuh2KyExmw._0Yu58fAFqJ8s8A8xQEq8SdHj-8upOybcmBoNbtOsSM&dib_tag=se&keywords=Windsurfing%2Bkit&qid=1761793898&sprefix=windsurfing%2Bki%2Caps%2C157&sr=8-5-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=bbf4e4d6e2576d5ef21fb0fdba5dcf5e&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Spatium-Windsurf-Professional-Inflatable-Windsurfing/dp/B0C58H8TY4?crid=FR92R1JEMA7E&dib=eyJ2IjoiMSJ9.0KlgUTlBjCZXNTtzqgrQ123RCfjZ_9WnHz7HXIFYDJtMG_JfRS6VCxKHqwUMtXstGiSrvjdVMHPFvvb2bUY2Hc2meeRHAIscgDLhf6DwCxUn2L4dUwQU6GzJaqoLxzuhe09GonG1g4OO7AL1rAdPpqlJ_R1mO7kGYyFvl08Mw8D-n5KlTITB6VYJ1VLLwuxWxvopthZToJs5Z47BrE3_4FcurNG7wHBUM07DU9RJsgnQvU3vzfcN0fDlJ2oG-v1ELqdgv6cIvbXcv45SkWWFilT3dxR8adsKILuh2KyExmw._0Yu58fAFqJ8s8A8xQEq8SdHj-8upOybcmBoNbtOsSM&dib_tag=se&keywords=Windsurfing%2Bkit&qid=1761793898&sprefix=windsurfing%2Bki%2Caps%2C157&sr=8-11&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=325ec864848682436e78c5ca11e0fa06&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Inflatable-Professional-Rotatable-Freestanding-Windsurfing/dp/B0FN3XR6MW?crid=FR92R1JEMA7E&dib=eyJ2IjoiMSJ9.0KlgUTlBjCZXNTtzqgrQ123RCfjZ_9WnHz7HXIFYDJtMG_JfRS6VCxKHqwUMtXstGiSrvjdVMHPFvvb2bUY2Hc2meeRHAIscgDLhf6DwCxUn2L4dUwQU6GzJaqoLxzuhe09GonG1g4OO7AL1rAdPpqlJ_R1mO7kGYyFvl08Mw8D-n5KlTITB6VYJ1VLLwuxWxvopthZToJs5Z47BrE3_4FcurNG7wHBUM07DU9RJsgnQvU3vzfcN0fDlJ2oG-v1ELqdgv6cIvbXcv45SkWWFilT3dxR8adsKILuh2KyExmw._0Yu58fAFqJ8s8A8xQEq8SdHj-8upOybcmBoNbtOsSM&dib_tag=se&keywords=Windsurfing+kit&qid=1761793898&sprefix=windsurfing+ki%2Caps%2C157&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7dd6867595d4cb1c7c8cc10632a3045d&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Inflatable-Surfing-Handheld-Windsurfing-Portable/dp/B0FKGB3C94?crid=FR92R1JEMA7E&dib=eyJ2IjoiMSJ9.0KlgUTlBjCZXNTtzqgrQ123RCfjZ_9WnHz7HXIFYDJtMG_JfRS6VCxKHqwUMtXstGiSrvjdVMHPFvvb2bUY2Hc2meeRHAIscgDLhf6DwCxUn2L4dUwQU6GzJaqoLxzuhe09GonG1g4OO7AL1rAdPpqlJ_R1mO7kGYyFvl08Mw8D-n5KlTITB6VYJ1VLLwuxWxvopthZToJs5Z47BrE3_4FcurNG7wHBUM07DU9RJsgnQvU3vzfcN0fDlJ2oG-v1ELqdgv6cIvbXcv45SkWWFilT3dxR8adsKILuh2KyExmw._0Yu58fAFqJ8s8A8xQEq8SdHj-8upOybcmBoNbtOsSM&dib_tag=se&keywords=Windsurfing%2Bkit&qid=1761793898&sprefix=windsurfing%2Bki%2Caps%2C157&sr=8-7&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=b220282f39c443fb14df38ec9cc7dc8a&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kitesurfing",
+    "title": "Kitesurfing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Slingshot-Kiteboarding-B2-Trainer-Kite/dp/B01CT9PZ5Y?crid=1EE3Z9GNBOCTG&dib=eyJ2IjoiMSJ9.P8lym9aaHIYwMvFGo7tV3iCvs1_emZo3KKUH6eecvl6BRIss-xMIE_MKy-V-eCTdfN4Ua9juZaHAW9QU9-i1i5eoWBZezl9Ad4OT-rMQ-yap65sY00xH0f4XddLODrpN1reg2KmzrE9vYC9NkRnEdAOgUmfitIuGrsTWvgeu4wHc6Azd2uWMfXUcabsTBytcPyvXe0rNQQ3wnFA-531UmOa3gc9wK9wdtMSBh9yWX0aTpG4nrhBznD9uzZHeg-yR4rVVAb-vZ9wau5kCbHhS_p7pWIxUIwp9989GKc_Pvdo.2sgy7uknjh1xLZSpLMQLx5f1B7GogqlU-DepX_t6IFQ&dib_tag=se&keywords=Kitesurfing+kit&qid=1761793952&sprefix=kitesurfing+kit%2Caps%2C140&sr=8-4&linkCode=ll1&tag=newhobbydaily-20&linkId=bfd088639ceb69044adb3b50981c1e4a&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Slingshot-Kiteboarding-B3-Light-Traction/dp/B000K89G2A?crid=1EE3Z9GNBOCTG&dib=eyJ2IjoiMSJ9.P8lym9aaHIYwMvFGo7tV3iCvs1_emZo3KKUH6eecvl6BRIss-xMIE_MKy-V-eCTdfN4Ua9juZaHAW9QU9-i1i5eoWBZezl9Ad4OT-rMQ-yap65sY00xH0f4XddLODrpN1reg2KmzrE9vYC9NkRnEdAOgUmfitIuGrsTWvgeu4wHc6Azd2uWMfXUcabsTBytcPyvXe0rNQQ3wnFA-531UmOa3gc9wK9wdtMSBh9yWX0aTpG4nrhBznD9uzZHeg-yR4rVVAb-vZ9wau5kCbHhS_p7pWIxUIwp9989GKc_Pvdo.2sgy7uknjh1xLZSpLMQLx5f1B7GogqlU-DepX_t6IFQ&dib_tag=se&keywords=Kitesurfing%2Bkit&qid=1761793952&sprefix=kitesurfing%2Bkit%2Caps%2C140&sr=8-6&th=1&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=ed8994ac7edeb83150872f05a42b3dc5&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Progressive-Kiteboarding-Complete-Kitesurfing-Package/dp/B083W2FTM9?crid=1EE3Z9GNBOCTG&dib=eyJ2IjoiMSJ9.P8lym9aaHIYwMvFGo7tV3iCvs1_emZo3KKUH6eecvl6BRIss-xMIE_MKy-V-eCTdfN4Ua9juZaHAW9QU9-i1i5eoWBZezl9Ad4OT-rMQ-yap65sY00xH0f4XddLODrpN1reg2KmzrE9vYC9NkRnEdAOgUmfitIuGrsTWvgeu4wHc6Azd2uWMfXUcabsTBytcPyvXe0rNQQ3wnFA-531UmOa3gc9wK9wdtMSBh9yWX0aTpG4nrhBznD9uzZHeg-yR4rVVAb-vZ9wau5kCbHhS_p7pWIxUIwp9989GKc_Pvdo.2sgy7uknjh1xLZSpLMQLx5f1B7GogqlU-DepX_t6IFQ&dib_tag=se&keywords=Kitesurfing+kit&qid=1761793952&sprefix=kitesurfing+kit%2Caps%2C140&sr=8-8&linkCode=ll1&tag=newhobbydaily-20&linkId=7007d94d9e7d43eeb08fef3643754502&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "surfing",
+    "title": "Surfing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/KONA-SURF-CO-Softboard-Bodyboard/dp/B07N33W6RG?content-id=amzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780%3Aamzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780&crid=1ISUZBKNMR3UK&cv_ct_cx=Surfing+kit&keywords=Surfing+kit&pd_rd_i=B07N33W6RG&pd_rd_r=94fbb94b-c0c5-4cac-a370-2ce92dac7720&pd_rd_w=FNUjg&pd_rd_wg=p0dVa&pf_rd_p=d5a4c576-1444-4de3-bd17-3c25a21a3780&pf_rd_r=C3AW532KZVQ0GTEWJSE0&qid=1761794001&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=surfing+kit%2Caps%2C155&sr=1-2-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=e0c5afe4000058225eecc9e727f067ed&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Rock-It-58-Albert-Surfboard-Gray/dp/B01F6I75PS?crid=3K0DELA7468TC&dib=eyJ2IjoiMSJ9.JH-uReyacBLiGInRLszWulFxSVbBHPwT9-w4J-W5jCSpoAPEd8MVLwuaOHV6OPRmCikYO26m6_3yP2dhtydh5iuRbld1Oq4EIWCodsKHzEH-icTYci1e-nErPQcOdUoxoL4s9_C-3CFxlPDYrI-Yph--c6Gj5SLTVXnJOQA2rHGVyhhrN4rRysPeXGt5yWC1T3NLQr3iZROiergPxhPWadDaAmj-4GAYTd1kh8O71s-Y5DQM8aCuxY5cg-w_JBd_oSB815niNVVH-Ueegh6v1Bk0Hdj5_UKFndADSZzm4J0.rnp9PdiSsY-R0emAjfEbLI4vBI3HlBykSGuzDqMWQ1I&dib_tag=se&keywords=Surf%2Bboard&qid=1761794024&s=sporting-goods&sprefix=surf%2Bboard%2Csporting%2C123&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=b3bf802b1e9a5317c6bf9cccfe94403f&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Wavestorm-Classic-Longboard-Surfboard-Blueburst/dp/B0863DZ5C4?crid=3K0DELA7468TC&dib=eyJ2IjoiMSJ9.JH-uReyacBLiGInRLszWulFxSVbBHPwT9-w4J-W5jCSpoAPEd8MVLwuaOHV6OPRmCikYO26m6_3yP2dhtydh5iuRbld1Oq4EIWCodsKHzEH-icTYci1e-nErPQcOdUoxoL4s9_C-3CFxlPDYrI-Yph--c6Gj5SLTVXnJOQA2rHGVyhhrN4rRysPeXGt5yWC1T3NLQr3iZROiergPxhPWadDaAmj-4GAYTd1kh8O71s-Y5DQM8aCuxY5cg-w_JBd_oSB815niNVVH-Ueegh6v1Bk0Hdj5_UKFndADSZzm4J0.rnp9PdiSsY-R0emAjfEbLI4vBI3HlBykSGuzDqMWQ1I&dib_tag=se&keywords=Surf%2Bboard&qid=1761794024&s=sporting-goods&sprefix=surf%2Bboard%2Csporting%2C123&sr=1-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=64e44fd7e04919d8cf5cbbec3dca3f1b&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bodyboarding",
+    "title": "Bodyboarding",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Veer-Adult-Body-Board-Yellow/dp/B0C1QT6ZM9?crid=1Z0KC514PAIL1&dib=eyJ2IjoiMSJ9.ACdX4VaReJJfA4akv68cv7LuWOQxWt1sIotBd5jFjpxVq08lQwKiRBIJU5jbDHKq1DnZkPWLy6fHY2l1llzeenc0HHFv5-6ZtLoC-sGQ3ml6mGbdMQ6O-KpmXstuRAJWoSok2yaHFUMG8rXPxRI5ZbWs57GuP90pgsCbaJ_xJ6Q7K1o8VUh24rI-fnwxVqEwpz2ep296NnUBjbzFrlG6Wnhdl1sj8IrfWq_pFuKHcj3GaJv9m5kna8cAK65rXIvt1BzYwhaOOJGme4njkFr3QIHgrANHxhe9mwH5nXOsHHo.tj81ADiqoolsqqSzeIllbkBbhX22QGBWx1fHh9ojag0&dib_tag=se&keywords=Bodyboarding&qid=1761794048&s=sporting-goods&sprefix=bodyboarding%2Csporting%2C119&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8dff133f5c8ce7442a7d9790cbe232f9&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/KONA-SURF-CO-Softboard-Bodyboard/dp/B07L8M5F3T?crid=1Z0KC514PAIL1&dib=eyJ2IjoiMSJ9.ACdX4VaReJJfA4akv68cv7LuWOQxWt1sIotBd5jFjpxVq08lQwKiRBIJU5jbDHKq1DnZkPWLy6fHY2l1llzeenc0HHFv5-6ZtLoC-sGQ3ml6mGbdMQ6O-KpmXstuRAJWoSok2yaHFUMG8rXPxRI5ZbWs57GuP90pgsCbaJ_xJ6Q7K1o8VUh24rI-fnwxVqEwpz2ep296NnUBjbzFrlG6Wnhdl1sj8IrfWq_pFuKHcj3GaJv9m5kna8cAK65rXIvt1BzYwhaOOJGme4njkFr3QIHgrANHxhe9mwH5nXOsHHo.tj81ADiqoolsqqSzeIllbkBbhX22QGBWx1fHh9ojag0&dib_tag=se&keywords=Bodyboarding&qid=1761794048&s=sporting-goods&sprefix=bodyboarding%2Csporting%2C119&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9fc26308ebfedb1199921f5af62ed74d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skimboarding",
+    "title": "Skimboarding",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/BPS-Gator-Inch-Skim-Board/dp/B07M5BQR78?crid=83AMITB24TJD&dib=eyJ2IjoiMSJ9.mlkbTBqMQFyX-T1p0jYLz7BtgEl7bWRSC4G8iBaQreMIWTUWAqdaQP0JpC6LifBKJAfTaa5bFuEEH9guQSqtDRZqP4wBi9cYHz5Nmhx7mQamrdjREE2iFHckxyf8Ik27S4lQR92bTZsWbSCbPuWuEW5ZHDYd5jPi4enmSW17Iga2bcOiqPMqsEd8OoQKK49TjCI1z7epGc4HAS_wsB3UzzUhMrrzs3pgzTICxr0VoH6HCRpbLj1gwBeVDlr9c45JZI44GyXFP1pEFjnqYs7eWpRw3lcrK5D4qnbYsOAB_yU.1hsklczV7P4-R2Jj3jl3rRyRMSivDMzAzzE1YRRmnYg&dib_tag=se&keywords=Skimboarding&qid=1761794073&s=sporting-goods&sprefix=skimboarding%2Csporting%2C113&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8f26c3a75ad06ca241e099158c4abbfa&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/BPS-Flames-Skimboard-Inch-Black/dp/B0CP3BYW13?crid=83AMITB24TJD&dib=eyJ2IjoiMSJ9.mlkbTBqMQFyX-T1p0jYLz7BtgEl7bWRSC4G8iBaQreMIWTUWAqdaQP0JpC6LifBKJAfTaa5bFuEEH9guQSqtDRZqP4wBi9cYHz5Nmhx7mQamrdjREE2iFHckxyf8Ik27S4lQR92bTZsWbSCbPuWuEW5ZHDYd5jPi4enmSW17Iga2bcOiqPMqsEd8OoQKK49TjCI1z7epGc4HAS_wsB3UzzUhMrrzs3pgzTICxr0VoH6HCRpbLj1gwBeVDlr9c45JZI44GyXFP1pEFjnqYs7eWpRw3lcrK5D4qnbYsOAB_yU.1hsklczV7P4-R2Jj3jl3rRyRMSivDMzAzzE1YRRmnYg&dib_tag=se&keywords=Skimboarding&qid=1761794073&s=sporting-goods&sprefix=skimboarding%2Csporting%2C113&sr=1-6&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=9640819ad407f9c504e8cd7b868b613d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snorkeling",
+    "title": "Snorkeling",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/WSTOO-Snorkeling-Panoramic-Anti-Leak-Travelers/dp/B0CPQ5D161?crid=2EXCPNPOYIWYE&dib=eyJ2IjoiMSJ9.45UrJ03rjKt6_Kpq2A_wsbot8WhX-Yp32L787g3DoqhNIE93XgpaOQkD3vR9eu4_pPmfoIhMdS05MVgkhWiGoWnh6chU1fL52TZ7ZGS8Fdzg_F3Pieni7lO55AgG3652CW2XHFxVDljlsttNksS0S4D4oxFKP90kBnz-6o928rzTtyW_XmAe8XwjLPvjPEPrr-tsjLhI02Bde-YwvSgMcrR0ryU-M-p11ekP5rM9oE0Ops0kLU0eQZmppeQt4NWKJDdpUYazEkf3Lu2dClApbkcOK4WqgPCAbUaCDaocE5Q.iPmehN7FbBI81v2FW8YFUFP-AikTJ73ePTTPWyIrg0o&dib_tag=se&keywords=Snorkeling%2Bkit&qid=1761794102&s=sporting-goods&sprefix=snorkeling%2Bkit%2Csporting%2C119&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=1954d2d82117cdeb08574fefa64cd07b&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Aegend-Snorkeling-Panoramic-Technology-Adjustable/dp/B0D8T1X73S?crid=2EXCPNPOYIWYE&dib=eyJ2IjoiMSJ9.45UrJ03rjKt6_Kpq2A_wsbot8WhX-Yp32L787g3DoqhNIE93XgpaOQkD3vR9eu4_pPmfoIhMdS05MVgkhWiGoWnh6chU1fL52TZ7ZGS8Fdzg_F3Pieni7lO55AgG3652CW2XHFxVDljlsttNksS0S4D4oxFKP90kBnz-6o928rzTtyW_XmAe8XwjLPvjPEPrr-tsjLhI02Bde-YwvSgMcrR0ryU-M-p11ekP5rM9oE0Ops0kLU0eQZmppeQt4NWKJDdpUYazEkf3Lu2dClApbkcOK4WqgPCAbUaCDaocE5Q.iPmehN7FbBI81v2FW8YFUFP-AikTJ73ePTTPWyIrg0o&dib_tag=se&keywords=Snorkeling%2Bkit&qid=1761794102&s=sporting-goods&sprefix=snorkeling%2Bkit%2Csporting%2C119&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=5ef15c5aeb44a933277324447715e0bc&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Viginsul-Snorkeling-Panoramic-Adjustable-Anti-Leak/dp/B0BD3961XR?content-id=amzn1.sym.ab2f90ad-3f8d-43ce-ac3a-7446bd8192fd%3Aamzn1.sym.ab2f90ad-3f8d-43ce-ac3a-7446bd8192fd&crid=2EXCPNPOYIWYE&cv_ct_cx=Snorkeling%2Bkit&keywords=Snorkeling%2Bkit&pd_rd_i=B0BD3961XR&pd_rd_r=19baa14c-ac85-4c7d-ac09-b6a7fb4ede7e&pd_rd_w=b3CfU&pd_rd_wg=np4cr&pf_rd_p=ab2f90ad-3f8d-43ce-ac3a-7446bd8192fd&pf_rd_r=0K747BHDM06DCA3XQNXR&qid=1761794102&s=sporting-goods&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=snorkeling%2Bkit%2Csporting%2C119&sr=1-1-baa1f287-65d3-41a3-a655-8bbba0531537-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=4aa852994a3f14552f31396164ce1ef7&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scuba-diving",
+    "title": "Scuba diving",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": []
+  },
+  {
+    "id": "free-diving",
+    "title": "Free diving",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Underwater-Flashlight-Adjustable-Waterproof-Professional/dp/B0FG275T29?crid=34FYVF1PWFSQZ&dib=eyJ2IjoiMSJ9.UGxKV8nfblKQlAeJc_hgTS7H4_bVeGMlkSQ2vooiaFyjcKDVIUnFr_QQ4fJWQ3xYOTS5_M_bAjld36Q7Jhp6NStGqXrhLooCPoIN6xUcEvzb3e472eniPt9zZ9vGkMgmu-bBddi-ZTscSzcHe7cQSlX2h5OC0sB5EztBq00lfbUFZVkD5T1JJgvBXEj_3Ge8zt2sYEC1S769TYTfskEJbDITxD9amINcUPMHtom38x9jTeUoVh-87GbLRY_mVL_ZdZFkCYEMZOn7hqoiNW1DDj7_Io55R5n_as0DeVr2lOA.ksq7ZLKhBNTnv2bvmVbh-rMnXNVSfSRlyB4lXpmB8C8&dib_tag=se&keywords=Free%2Bdiving%2Bkit&qid=1761794162&s=sporting-goods&sprefix=free%2Bdiving%2Bkit%2Csporting%2C109&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=825045cce673e1b49f5b989e7777712d&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spearfishing",
+    "title": "Spearfishing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Lasnten-Hawaiian-Fishing-Fiberglass-Spearfishing/dp/B0F1TCFM5Y?crid=3FC6FWWY4E7AF&dib=eyJ2IjoiMSJ9.cZ9R4dZ0r1HpuM03a02qFrmmGa6fbvB9UI-fQ4tbsxAD6_yEAo89AV4YWUSFXGioCfUvap9lWALXCsXIqBtbYqC9lXSLsIjDw77yiO7omp4-HNhLwdqf7BmH9VyV2hhKjUSZNRZhe2tKdabtiI_oeg0V5chnki_pDQfDu6luUreEwwbH5pA6wak5FuBuBlQ0j5sgrQyU19v2hkR0PjVrrDCFpd7L_jvD9pNwYkZzW6aLnVwbi673jSSa9wGOYWAqQYNtE_JxhoXAHamGhLEH16DMnCYE3DGVqh-V3brVQnQ.9o2V4Ysjk8uYh6Kc7XwmwiUdS4WoDxtED4v1HDshEeQ&dib_tag=se&keywords=Spearfishing%2Bkit&qid=1761794179&s=sporting-goods&sprefix=spearfishing%2Bkit%2Csporting%2C122&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c1b3a2661c5658c239660cd4c358a8db&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Hawaiian-Sling-Fishing-Spear-Set/dp/B0D9HMCBX6?crid=3FC6FWWY4E7AF&dib=eyJ2IjoiMSJ9.cZ9R4dZ0r1HpuM03a02qFrmmGa6fbvB9UI-fQ4tbsxAD6_yEAo89AV4YWUSFXGioCfUvap9lWALXCsXIqBtbYqC9lXSLsIjDw77yiO7omp4-HNhLwdqf7BmH9VyV2hhKjUSZNRZhe2tKdabtiI_oeg0V5chnki_pDQfDu6luUreEwwbH5pA6wak5FuBuBlQ0j5sgrQyU19v2hkR0PjVrrDCFpd7L_jvD9pNwYkZzW6aLnVwbi673jSSa9wGOYWAqQYNtE_JxhoXAHamGhLEH16DMnCYE3DGVqh-V3brVQnQ.9o2V4Ysjk8uYh6Kc7XwmwiUdS4WoDxtED4v1HDshEeQ&dib_tag=se&keywords=Spearfishing+kit&qid=1761794179&s=sporting-goods&sprefix=spearfishing+kit%2Csporting%2C122&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=91ee4cf175256d5807919e49b265fd10&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Neoprene-Spearfishing-Camouflage-Freediving-Snorkeling/dp/B0CG9LCRYW?crid=3FC6FWWY4E7AF&dib=eyJ2IjoiMSJ9.cZ9R4dZ0r1HpuM03a02qFrmmGa6fbvB9UI-fQ4tbsxAD6_yEAo89AV4YWUSFXGioCfUvap9lWALXCsXIqBtbYqC9lXSLsIjDw77yiO7omp4-HNhLwdqf7BmH9VyV2hhKjUSZNRZhe2tKdabtiI_oeg0V5chnki_pDQfDu6luUreEwwbH5pA6wak5FuBuBlQ0j5sgrQyU19v2hkR0PjVrrDCFpd7L_jvD9pNwYkZzW6aLnVwbi673jSSa9wGOYWAqQYNtE_JxhoXAHamGhLEH16DMnCYE3DGVqh-V3brVQnQ.9o2V4Ysjk8uYh6Kc7XwmwiUdS4WoDxtED4v1HDshEeQ&dib_tag=se&keywords=Spearfishing%2Bkit&qid=1761794179&s=sporting-goods&sprefix=spearfishing%2Bkit%2Csporting%2C122&sr=1-15-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=7bc9dca83a6ddb3d24e30b3ffd7d0056&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fishing",
+    "title": "Fishing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Sougayilang-Telescopic-Saltwater-Freshwater-Fishing-1-8M/dp/B079GJ6K2R?crid=3966PLWD95W0G&dib=eyJ2IjoiMSJ9.RuyWoqNd2EKdZOusPYrOhJYQ4lXonxBVyUefp1qCtfZg8nvW2_ApMRg2R9wkMh8UPcI5JYUQeGIP0q5LUSyK0KEjviIsLgEOWOWjfpBVgkKs3b8lqia5RayAE2S3qU7CcIZSwu7dtmWze9nwLi7kv0CmNd0x9CrPU2mj7d5ZL_e5eoOpnQyA5fdkfZKcJIiAEOB2agTg-N0cpJtQbeCS1x6WIzTZBcmvBEHDu3QAqf0j6841EFpxgYsuI_IqLFb_s9oAOgSpwk_cMKs9sEK7yznaUZGWP7_7mXf6BvnU7js.DYJz7snlYocL93Zjx_2u-uP1wJkhCDtI1DWwOJ7XXao&dib_tag=se&keywords=Fishing%2Bkit&qid=1761794229&s=sporting-goods&sprefix=fishing%2Bkit%2Csporting%2C124&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c89da11f02f5a908070018c3a85b3e7c&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/PLUSINNO-Crankbaits-Accessories-Equipment-Freshwater/dp/B0C3H54HKQ?crid=3966PLWD95W0G&dib=eyJ2IjoiMSJ9.RuyWoqNd2EKdZOusPYrOhJYQ4lXonxBVyUefp1qCtfZg8nvW2_ApMRg2R9wkMh8UPcI5JYUQeGIP0q5LUSyK0KEjviIsLgEOWOWjfpBVgkKs3b8lqia5RayAE2S3qU7CcIZSwu7dtmWze9nwLi7kv0CmNd0x9CrPU2mj7d5ZL_e5eoOpnQyA5fdkfZKcJIiAEOB2agTg-N0cpJtQbeCS1x6WIzTZBcmvBEHDu3QAqf0j6841EFpxgYsuI_IqLFb_s9oAOgSpwk_cMKs9sEK7yznaUZGWP7_7mXf6BvnU7js.DYJz7snlYocL93Zjx_2u-uP1wJkhCDtI1DWwOJ7XXao&dib_tag=se&keywords=Fishing%2Bkit&qid=1761794229&s=sporting-goods&sprefix=fishing%2Bkit%2Csporting%2C124&sr=1-4&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=a93bd2aeb85430bf52390f73a6e50114&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/KastKing-SteelStream-6pc-Fishing-Tool/dp/B0CNCYJHG5?crid=3966PLWD95W0G&dib=eyJ2IjoiMSJ9.RuyWoqNd2EKdZOusPYrOhJYQ4lXonxBVyUefp1qCtfZg8nvW2_ApMRg2R9wkMh8UPcI5JYUQeGIP0q5LUSyK0KEjviIsLgEOWOWjfpBVgkKs3b8lqia5RayAE2S3qU7CcIZSwu7dtmWze9nwLi7kv0CmNd0x9CrPU2mj7d5ZL_e5eoOpnQyA5fdkfZKcJIiAEOB2agTg-N0cpJtQbeCS1x6WIzTZBcmvBEHDu3QAqf0j6841EFpxgYsuI_IqLFb_s9oAOgSpwk_cMKs9sEK7yznaUZGWP7_7mXf6BvnU7js.DYJz7snlYocL93Zjx_2u-uP1wJkhCDtI1DWwOJ7XXao&dib_tag=se&keywords=Fishing+kit&qid=1761794229&s=sporting-goods&sprefix=fishing+kit%2Csporting%2C124&sr=1-5&linkCode=ll1&tag=newhobbydaily-20&linkId=4bd43cf24c2acadbd64c5db757267e86&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/SKYSPER-Fishing-Backpack-Storage-Equipment/dp/B0FGJ19N1J?crid=3966PLWD95W0G&dib=eyJ2IjoiMSJ9.RuyWoqNd2EKdZOusPYrOhJYQ4lXonxBVyUefp1qCtfZg8nvW2_ApMRg2R9wkMh8UPcI5JYUQeGIP0q5LUSyK0KEjviIsLgEOWOWjfpBVgkKs3b8lqia5RayAE2S3qU7CcIZSwu7dtmWze9nwLi7kv0CmNd0x9CrPU2mj7d5ZL_e5eoOpnQyA5fdkfZKcJIiAEOB2agTg-N0cpJtQbeCS1x6WIzTZBcmvBEHDu3QAqf0j6841EFpxgYsuI_IqLFb_s9oAOgSpwk_cMKs9sEK7yznaUZGWP7_7mXf6BvnU7js.DYJz7snlYocL93Zjx_2u-uP1wJkhCDtI1DWwOJ7XXao&dib_tag=se&keywords=Fishing%2Bkit&qid=1761794229&s=sporting-goods&sprefix=fishing%2Bkit%2Csporting%2C124&sr=1-33-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9idGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=49b4a5eb6d3143b2c5a3e25055c3eab3&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fly-fishing",
+    "title": "Fly fishing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Sougayilang-Lightweight-Portable-Machined-Aluminum/dp/B085RPWTWJ?crid=26T7JTYUFR7WB&dib=eyJ2IjoiMSJ9.4X2AkNtd-78Mmj1LzbsiW-YSakLTRBiZBUT6Fq-2_yKE-mmhC7bhiKu4Q4q5D2R_OnYtnOAOVP_2O3GpWURcoln6MK9_ZCo3eyZTdnoBR452NtTjmivflawHxuLVi5WLaol9luyzG6L6KZWZ0_wCRzI64FuMa12ulEU0fgssYOkNhetSCSWcdDK1w5m28upYuJC4cXcxoFlh7b3LTh8apD2ll3Gc6feqkfBsSNm7GUQsUvBfbzmbFpSRE6rFNJo2DFa8giT-5EgacKsb4mTSbbr9uueLfifRQ7zu7sNAClk.WOLvLIzbprhZHAQ8F2G7zcbW4aMDMFEgSpMrO5xKVHw&dib_tag=se&keywords=fly%2BFishing%2Bkit&qid=1761794280&s=sporting-goods&sprefix=fly%2Bfishing%2Bkit%2Csporting%2C115&sr=1-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c2421f8bb67e51be64a0cc6fa3d1da73&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Fishing-Assortment-100pcs-Streamer-Steelhead/dp/B08HGMSC5B?crid=26T7JTYUFR7WB&dib=eyJ2IjoiMSJ9.4X2AkNtd-78Mmj1LzbsiW-YSakLTRBiZBUT6Fq-2_yKE-mmhC7bhiKu4Q4q5D2R_OnYtnOAOVP_2O3GpWURcoln6MK9_ZCo3eyZTdnoBR452NtTjmivflawHxuLVi5WLaol9luyzG6L6KZWZ0_wCRzI64FuMa12ulEU0fgssYOkNhetSCSWcdDK1w5m28upYuJC4cXcxoFlh7b3LTh8apD2ll3Gc6feqkfBsSNm7GUQsUvBfbzmbFpSRE6rFNJo2DFa8giT-5EgacKsb4mTSbbr9uueLfifRQ7zu7sNAClk.WOLvLIzbprhZHAQ8F2G7zcbW4aMDMFEgSpMrO5xKVHw&dib_tag=se&keywords=fly%2BFishing%2Bkit&qid=1761794280&s=sporting-goods&sprefix=fly%2Bfishing%2Bkit%2Csporting%2C115&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=6d875e1331fedb5401f9e1842be0c9ee&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Booms-Fishing-Clipper-Retractor-Magnetic/dp/B094QMWF71?crid=26T7JTYUFR7WB&dib=eyJ2IjoiMSJ9.4X2AkNtd-78Mmj1LzbsiW-YSakLTRBiZBUT6Fq-2_yKE-mmhC7bhiKu4Q4q5D2R_OnYtnOAOVP_2O3GpWURcoln6MK9_ZCo3eyZTdnoBR452NtTjmivflawHxuLVi5WLaol9luyzG6L6KZWZ0_wCRzI64FuMa12ulEU0fgssYOkNhetSCSWcdDK1w5m28upYuJC4cXcxoFlh7b3LTh8apD2ll3Gc6feqkfBsSNm7GUQsUvBfbzmbFpSRE6rFNJo2DFa8giT-5EgacKsb4mTSbbr9uueLfifRQ7zu7sNAClk.WOLvLIzbprhZHAQ8F2G7zcbW4aMDMFEgSpMrO5xKVHw&dib_tag=se&keywords=fly%2BFishing%2Bkit&qid=1761794280&s=sporting-goods&sprefix=fly%2Bfishing%2Bkit%2Csporting%2C115&sr=1-15-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=c089ea9b008c583a646b547a76718190&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Bassdash-Breathable-Lightweight-Stocking-Fishing/dp/B07VW5SCPZ?crid=26T7JTYUFR7WB&dib=eyJ2IjoiMSJ9.4X2AkNtd-78Mmj1LzbsiW-YSakLTRBiZBUT6Fq-2_yKE-mmhC7bhiKu4Q4q5D2R_OnYtnOAOVP_2O3GpWURcoln6MK9_ZCo3eyZTdnoBR452NtTjmivflawHxuLVi5WLaol9luyzG6L6KZWZ0_wCRzI64FuMa12ulEU0fgssYOkNhetSCSWcdDK1w5m28upYuJC4cXcxoFlh7b3LTh8apD2ll3Gc6feqkfBsSNm7GUQsUvBfbzmbFpSRE6rFNJo2DFa8giT-5EgacKsb4mTSbbr9uueLfifRQ7zu7sNAClk.WOLvLIzbprhZHAQ8F2G7zcbW4aMDMFEgSpMrO5xKVHw&dib_tag=se&keywords=fly%2BFishing%2Bkit&qid=1761794280&s=sporting-goods&sprefix=fly%2Bfishing%2Bkit%2Csporting%2C115&sr=1-31-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9idGY&th=1&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=85d9f885268946e657af0bce5bab92e8&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ice-fishing",
+    "title": "Ice fishing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/QualyQualy-Fishing-Combo-Complete-Holder/dp/B0CKMX44XG?crid=2ZX4A1VLMDHI7&dib=eyJ2IjoiMSJ9.TBCqrtTMzSXGphApjGwiGNDdlLAQpbpwU6Lq9gNWnz6WV-JmWcU6rU4VzQRAF3lRGAvf9cK95jGLjLrDEfw_UKiyJSCGTkqY4Mk8Z67NZUtBJJ7OO0x3UI3GjrmsOLLRvfPHERoHJFa9p70QaOBhyT0TdMe9zEbWtovs_0_p9hKpllko5_J55uiVYZ_BxSnfUhcr559S6Thloga_hkmcfTNJH1em7E_EbrTRrE-VY4G09rEEeCLlasnNq7oRL5zPPi9cMsB1GDHIgW4l2jcQgk-90lRP9BMv7aFzaOScTyI.MPNMvo3BgnzRhLwcDsC8sHOImGFkEkH9XbkKMuGWWbI&dib_tag=se&keywords=Ice%2Bfishing%2Bkit&qid=1761794342&s=sporting-goods&sprefix=ice%2Bfishing%2Bkit%2Csporting%2C122&sr=1-5&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=3269745dc1c8de75290b6ecebbcaccfd&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/VEVOR-Portable-Insulated-Hub-Style-Carrying/dp/B0DJQ9VP97?crid=GMJPYDVT7BWE&dib=eyJ2IjoiMSJ9.6ix-mx4II_2bP3dsEk1P0EAD822YxEUMVVdGbdPZ_AVvXVqOhGhFQqeeKU0EKb6M23_QWb24iQrgsk3SzFWjlLuvs_H89hBATL-Gnrg5H4LriGbsDJMtr-WD_kxfJ8WUG43sRqAreKmofkloEv8AXDmax5iYEtQ-vzncJw-zj8SoBQJ_7VzgTNG47ZfsXkjBt5_uJCUOfDVlqmKB8gKiVnWEKg10zsT9LDsUTW-fMGoWjm_kdtyvEEf-fxQi7Iz9QTaRBPpPsLf4B3UJ8gDMTg4EfvhBQMXuNNqavskdDBQ.TnSuSiy0NpL62U8HJx4ZUwoIqHNISxK9U9jgbwgoYW8&dib_tag=se&keywords=Ice%2Bfishing%2Btent&qid=1761794361&s=sporting-goods&sprefix=ice%2Bfishing%2Btent%2Csporting%2C121&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0ac29c3932b070702ddea92bfd3e4ed8&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Mr-Heater-Portable-10-Feet-Adapter/dp/B09NY65W2R?content-id=amzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780%3Aamzn1.sym.d5a4c576-1444-4de3-bd17-3c25a21a3780&crid=QLUTIA4TF1IB&cv_ct_cx=mr+buddy&keywords=mr+buddy&pd_rd_i=B09NY65W2R&pd_rd_r=0003293f-ee77-4824-894c-b3483c017065&pd_rd_w=HCe2B&pd_rd_wg=Iqk7c&pf_rd_p=d5a4c576-1444-4de3-bd17-3c25a21a3780&pf_rd_r=5P7917V22N679VPV9JBX&qid=1761794377&s=sporting-goods&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=mr+buddy%2Csporting%2C118&sr=1-2-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=e2ebaba51dbf5b2339aa00aab6123302&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bowfishing",
+    "title": "Bowfishing",
+    "blurb": "",
+    "categoryWeights": {
+      "exploration": 0.6,
+      "physical": 0.6,
+      "goodVibes": 0.4
+    },
+    "affiliateKits": [
+      {
+        "level": "Beginner",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/PANDARUS-Bowfishing-Handed-Length-Adjustable/dp/B097T7B6R4?crid=3UYUL5X8UOPZ&dib=eyJ2IjoiMSJ9.XSLWbda-sH-uAWj87XePKFH9T3CJFH2tGNEpHrCFCOMe44NVm9WUVWQ7BFwW_wZNOYDwQVrhK1i7Jxg_SenlQm5qvmNko0WPBJmN6K3N-zhEleVuX7mcKieNn3hfF-9Zf73BZAEsL8cAceaf0YzSD3GIQeCWTzRNStjNNu34Qo63hQrDYFHJJ17wFx8ZxmFP7R44pMDkQ19K5fOfhnQNqxkDghvu2wia8MAAiLY85JiJ8L8BXjk13fUH0F1tFha5MrfFXpKKcPkkmbzRSpctHwBSH5-mIAW1lPpuaRiiKtg.rr6AiSYYzDtcl2-0ITpO8PeFGq6GOpXJwJZib3avCjM&dib_tag=se&keywords=bowfishing%2Bkit&qid=1761794402&s=sporting-goods&sprefix=bowfishing%2Bkit%2Csporting%2C136&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=fe3dc6c076d4f57ac3b047408b7c03b2&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Fishing-Bowfishing-Archery-Accessories-Compound/dp/B0B5P8DNN1?crid=3UYUL5X8UOPZ&dib=eyJ2IjoiMSJ9.XSLWbda-sH-uAWj87XePKFH9T3CJFH2tGNEpHrCFCOMe44NVm9WUVWQ7BFwW_wZNOYDwQVrhK1i7Jxg_SenlQm5qvmNko0WPBJmN6K3N-zhEleVuX7mcKieNn3hfF-9Zf73BZAEsL8cAceaf0YzSD3GIQeCWTzRNStjNNu34Qo63hQrDYFHJJ17wFx8ZxmFP7R44pMDkQ19K5fOfhnQNqxkDghvu2wia8MAAiLY85JiJ8L8BXjk13fUH0F1tFha5MrfFXpKKcPkkmbzRSpctHwBSH5-mIAW1lPpuaRiiKtg.rr6AiSYYzDtcl2-0ITpO8PeFGq6GOpXJwJZib3avCjM&dib_tag=se&keywords=bowfishing+kit&qid=1761794402&s=sporting-goods&sprefix=bowfishing+kit%2Csporting%2C136&sr=1-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll1&tag=newhobbydaily-20&linkId=8085d01b5fb39a795ea63a7a6181aa0b&language=en_US&ref_=as_li_ss_tl"
+          },
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/CENWTY-Bowfishing-Compound-Complete-Right-Handed/dp/B0CW9PMNK7?crid=3UYUL5X8UOPZ&dib=eyJ2IjoiMSJ9.XSLWbda-sH-uAWj87XePKFH9T3CJFH2tGNEpHrCFCOMe44NVm9WUVWQ7BFwW_wZNOYDwQVrhK1i7Jxg_SenlQm5qvmNko0WPBJmN6K3N-zhEleVuX7mcKieNn3hfF-9Zf73BZAEsL8cAceaf0YzSD3GIQeCWTzRNStjNNu34Qo63hQrDYFHJJ17wFx8ZxmFP7R44pMDkQ19K5fOfhnQNqxkDghvu2wia8MAAiLY85JiJ8L8BXjk13fUH0F1tFha5MrfFXpKKcPkkmbzRSpctHwBSH5-mIAW1lPpuaRiiKtg.rr6AiSYYzDtcl2-0ITpO8PeFGq6GOpXJwJZib3avCjM&dib_tag=se&keywords=bowfishing%2Bkit&qid=1761794402&s=sporting-goods&sprefix=bowfishing%2Bkit%2Csporting%2C136&sr=1-11&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=0ca34b891ea302c1974903abd37819c9&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "links": [
+          {
+            "label": "amazon.com",
+            "url": "https://www.amazon.com/Cajun-Winch-Pro-Bowfishing-Reel/dp/B07C4PCTK8?crid=3UYUL5X8UOPZ&dib=eyJ2IjoiMSJ9.XSLWbda-sH-uAWj87XePKFH9T3CJFH2tGNEpHrCFCOMe44NVm9WUVWQ7BFwW_wZNOYDwQVrhK1i7Jxg_SenlQm5qvmNko0WPBJmN6K3N-zhEleVuX7mcKieNn3hfF-9Zf73BZAEsL8cAceaf0YzSD3GIQeCWTzRNStjNNu34Qo63hQrDYFHJJ17wFx8ZxmFP7R44pMDkQ19K5fOfhnQNqxkDghvu2wia8MAAiLY85JiJ8L8BXjk13fUH0F1tFha5MrfFXpKKcPkkmbzRSpctHwBSH5-mIAW1lPpuaRiiKtg.rr6AiSYYzDtcl2-0ITpO8PeFGq6GOpXJwJZib3avCjM&dib_tag=se&keywords=bowfishing%2Bkit&qid=1761794402&s=sporting-goods&sprefix=bowfishing%2Bkit%2Csporting%2C136&sr=1-8&th=1&linkCode=ll1&tag=newhobbydaily-20&linkId=adddb04e4c2731b64ac1bf8f5de96a46&language=en_US&ref_=as_li_ss_tl"
+          }
+        ]
+      }
+    ]
+  }
+]
